@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/VerwaltendeOrganisation | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-27 | *Computable Name*:MII_EX_Biobank_Verwaltende_Organisation |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Biobank_Verwaltende_Organisation |
 
 The organization managing the specimen should be referenced using this extension. Requests regarding the specimens should be possible via this link and the contact information stored in the organization.
 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-ve
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:09:30+00:00",
+  "date" : "2026-11-30T08:54:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

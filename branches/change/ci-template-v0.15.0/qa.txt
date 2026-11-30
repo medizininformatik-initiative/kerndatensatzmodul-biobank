@@ -3,7 +3,7 @@ MII_IG_Biobank_DE : Validation Results
 
 err = 1094, warn = 534, info = 2028, broken links = 2
 IG Publisher Version: 3.0.7 Out of date - current version is 3.0.8
-Generated Fri Nov 27 14:13:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.biobank#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank)
+Generated Mon Nov 30 08:58:32 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.biobank#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank)
  Build Errors : 4 / 176 / 0
  /home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/fsh-generated/resources/CapabilityStatement-mii-cps-biobank-capabilitystatement : 3 / 17 / 53
  /home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/fsh-generated/resources/CodeSystem-mii-cs-biobank-contact-type : 9 / 2 / 4
@@ -3845,10 +3845,10 @@ WARNING: ValueSet/mii-vs-biobank-cellline-modification-clo: ValueSet.jurisdictio
 WARNING: ValueSet/mii-vs-biobank-cellline-modification-clo: ValueSet.compose.include[0].system: No definition could be found for URL value 'http://purl.obolibrary.org/obo/clo.owl'
 INFORMATION: ValueSet/mii-vs-biobank-cellline-modification-clo: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://purl.obolibrary.org/obo/clo.owl' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-biobank-cellline-modification-clo should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-modification-clo'): Error from http://127.0.0.1:8090/fhir: Error: [28a72c4b-377b-4237-861c-d90c1032107b]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
-Information: X-Request-Id: 8200634a-f79a-4df5-ba36-1fdfd4101c40
-WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-modification-clo'): Error from http://127.0.0.1:8090/fhir: Error: [28a72c4b-377b-4237-861c-d90c1032107b]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
-Information: X-Request-Id: b3ef7be1-4a7d-4394-8b1c-68a31f5850b4
+WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-modification-clo'): Error from http://127.0.0.1:8090/fhir: Error: [aaa5c60f-1fec-4e1d-9eba-eea369383450]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
+Information: X-Request-Id: 168750ec-20aa-4256-8e0b-4b925fb45a69
+WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-modification-clo'): Error from http://127.0.0.1:8090/fhir: Error: [aaa5c60f-1fec-4e1d-9eba-eea369383450]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
+Information: X-Request-Id: 2ac9c3c0-87d3-4ace-9896-f149da5dd615
 
 
 == fsh-generated/resources/ValueSet-mii-vs-biobank-cellline-morphology-sct.json ==
@@ -3867,10 +3867,10 @@ WARNING: ValueSet/mii-vs-biobank-cellline-proliferation: ValueSet.jurisdiction[0
 WARNING: ValueSet/mii-vs-biobank-cellline-proliferation: ValueSet.compose.include[0].system: No definition could be found for URL value 'http://purl.obolibrary.org/obo/pato.owl'
 INFORMATION: ValueSet/mii-vs-biobank-cellline-proliferation: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://purl.obolibrary.org/obo/pato.owl' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-biobank-cellline-proliferation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-proliferation'): Error from http://127.0.0.1:8090/fhir: Error: [0776dc02-2321-4f9b-8b03-79dddf80c13c]: A usable code system with URL http://purl.obolibrary.org/obo/pato.owl could not be resolved.
-Information: X-Request-Id: 014bf010-16e7-4c58-9e86-2e6205f2c8a5
-WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-proliferation'): Error from http://127.0.0.1:8090/fhir: Error: [0776dc02-2321-4f9b-8b03-79dddf80c13c]: A usable code system with URL http://purl.obolibrary.org/obo/pato.owl could not be resolved.
-Information: X-Request-Id: d48c9513-d8e0-44d2-a180-76d1058e399e
+WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-proliferation'): Error from http://127.0.0.1:8090/fhir: Error: [9aa3a197-cca6-4fce-86b8-9e89ff7f380a]: A usable code system with URL http://purl.obolibrary.org/obo/pato.owl could not be resolved.
+Information: X-Request-Id: c546865a-d8dc-4110-8804-f5d3746172eb
+WARNING: ValueSet.where(id = 'mii-vs-biobank-cellline-proliferation'): Error from http://127.0.0.1:8090/fhir: Error: [9aa3a197-cca6-4fce-86b8-9e89ff7f380a]: A usable code system with URL http://purl.obolibrary.org/obo/pato.owl could not be resolved.
+Information: X-Request-Id: fbb13147-2c9e-45f3-a1aa-98a93e7ac329
 
 
 == fsh-generated/resources/ValueSet-mii-vs-biobank-containertyp-sct.json ==
@@ -3890,9 +3890,9 @@ WARNING: ValueSet/mii-vs-biobank-dna-concentration-units-ucum: ValueSet.jurisdic
 INFORMATION: ValueSet/mii-vs-biobank-dna-concentration-units-ucum: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-biobank-dna-concentration-units-ucum should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-biobank-dna-concentration-units-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: b54884e6-2241-4b9c-a73a-763f3abcbeb6
+Information: X-Request-Id: be0245a2-3d2b-4286-8f52-82eedace5486
 WARNING: ValueSet.where(id = 'mii-vs-biobank-dna-concentration-units-ucum'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. No versions of this code system are known
-Information: X-Request-Id: 39e969c4-0631-40cf-aecf-a0bb462ea7f0
+Information: X-Request-Id: e6387f61-1a74-4bd7-9939-410df56aacfa
 
 
 == fsh-generated/resources/ValueSet-mii-vs-biobank-karyotyp-sct.json ==
@@ -3947,10 +3947,10 @@ WARNING: ValueSet/mii-vs-biobank-wachstumstyp-clo: ValueSet.jurisdiction[0].codi
 WARNING: ValueSet/mii-vs-biobank-wachstumstyp-clo: ValueSet.compose.include[0].system: No definition could be found for URL value 'http://purl.obolibrary.org/obo/clo.owl'
 INFORMATION: ValueSet/mii-vs-biobank-wachstumstyp-clo: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://purl.obolibrary.org/obo/clo.owl' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-biobank-wachstumstyp-clo should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: ValueSet.where(id = 'mii-vs-biobank-wachstumstyp-clo'): Error from http://127.0.0.1:8090/fhir: Error: [094139b0-d9a4-466c-872d-0ce7adb83836]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
-Information: X-Request-Id: 26d5dc6a-1e7f-4e12-b3d4-ea55efa6c61e
-WARNING: ValueSet.where(id = 'mii-vs-biobank-wachstumstyp-clo'): Error from http://127.0.0.1:8090/fhir: Error: [094139b0-d9a4-466c-872d-0ce7adb83836]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
-Information: X-Request-Id: adb6ef2d-e206-4655-a266-9e2ef4190e56
+WARNING: ValueSet.where(id = 'mii-vs-biobank-wachstumstyp-clo'): Error from http://127.0.0.1:8090/fhir: Error: [32bcf777-daf5-4d1e-875a-a72e2dbf0dd9]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
+Information: X-Request-Id: cc55a3ac-9b09-402b-bbaa-c3f4abebed39
+WARNING: ValueSet.where(id = 'mii-vs-biobank-wachstumstyp-clo'): Error from http://127.0.0.1:8090/fhir: Error: [32bcf777-daf5-4d1e-875a-a72e2dbf0dd9]: A usable code system with URL http://purl.obolibrary.org/obo/clo.owl could not be resolved.
+Information: X-Request-Id: 300377c0-adcd-4df3-b32a-1cd0b905b5f9
 
 
 == input/resources/Parameters-expansion-manifest.json ==

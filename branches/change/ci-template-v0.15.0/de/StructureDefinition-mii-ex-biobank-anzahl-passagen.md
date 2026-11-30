@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-passagen | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_EX_Biobank_Anzahl_Passagen |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_Biobank_Anzahl_Passagen |
 
 Zahl der Passagen, die die Zellinie oder das Organiod durchlaufen hat.
 
@@ -110,7 +110,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:09:30+00:00",
+  "date" : "2026-11-30T08:54:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

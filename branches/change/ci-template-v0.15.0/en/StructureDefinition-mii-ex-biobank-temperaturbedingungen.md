@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-27 | *Computable Name*:MII_EX_Biobank_Temperaturbedingungen |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Biobank_Temperaturbedingungen |
 
 This extension should be used to specify the prevailing temperature conditions in °C during processing or storage. Where possible, a range including upper and lower limits should always be provided.
 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-te
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:09:30+00:00",
+  "date" : "2026-11-30T08:54:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

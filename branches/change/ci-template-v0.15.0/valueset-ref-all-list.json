@@ -11,14 +11,14 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
-    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-ex-biobank-feature-r5.html" : "MII EX Biobank Feature R5",
+    "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
     "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -35,15 +35,15 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
-    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
-    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
+    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
+    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
   {
@@ -74,8 +74,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -120,15 +120,15 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
-    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
-    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
+    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
+    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
   {
@@ -159,8 +159,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -178,8 +178,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -197,8 +197,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -216,8 +216,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -235,8 +235,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -267,8 +267,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
     "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration"
   },
   {
@@ -286,8 +286,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -305,8 +305,8 @@
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
     "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
@@ -327,15 +327,15 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-observation-karyotyp.html" : "MII PR Biobank Observation Karyotyp",
-    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
-    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
+    "StructureDefinition-mii-pr-biobank-observation-morphologie.html" : "MII PR Biobank Observation Morphologie",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
     "StructureDefinition-mii-pr-biobank-observation-proliferation.html" : "MII PR Biobank Observation Proliferation",
+    "StructureDefinition-mii-pr-biobank-observation-wachstumstyp.html" : "MII PR Biobank Observation Wachstumstyp",
     "StructureDefinition-mii-pr-biobank-observation-dna-konzentration.html" : "MII PR Biobank Observation DNA Konzentration",
+    "StructureDefinition-mii-pr-biobank-organization.html" : "MII PR Biobank Organization Sammlung Biobank",
     "StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.html" : "MII PR Biobank Observation Qualitätsprüfung"
   },
   {
@@ -351,8 +351,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/specimen-processing-procedure",
@@ -367,8 +367,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/specimen-status",
@@ -383,8 +383,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/substance-category",
@@ -453,8 +453,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0487",
@@ -469,8 +469,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0493",
@@ -485,8 +485,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0916",
@@ -501,8 +501,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://fhir.bbmri-eric.eu/ValueSet/miabis-detailed-sample-type-vs",
@@ -514,8 +514,8 @@
     "systems" : ["https://fhir.bbmri-eric.eu/CodeSystem/miabis-detailed-samply-type-cs"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct",
@@ -540,8 +540,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-cellline-modification-clo",
@@ -591,8 +591,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-dna-concentration-units-ucum",
@@ -629,8 +629,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct",
@@ -643,8 +643,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
-    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid",
-    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe"
+    "StructureDefinition-mii-pr-biobank-specimen.html" : "MII PR Biobank Specimen Bioprobe",
+    "StructureDefinition-mii-pr-biobank-zellinie-organoid.html" : "MII PR Biobank Specimen Zellinie Organoid"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene",

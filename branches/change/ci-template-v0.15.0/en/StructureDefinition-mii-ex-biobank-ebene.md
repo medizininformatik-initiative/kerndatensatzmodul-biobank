@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-27 | *Computable Name*:MII_EX_Biobank_Ebene |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Biobank_Ebene |
 
 This extension allows expressing to which specimen level this specimen is assigned.
 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-eb
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:09:30+00:00",
+  "date" : "2026-11-30T08:54:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
