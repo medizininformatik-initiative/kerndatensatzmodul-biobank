@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Diagnose | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_EX_Biobank_Diagnose |
+| Active as of 2026-12-10 | *Computable Name*:MII_EX_Biobank_Diagnose |
 
 This extension allows expressing that material with the referenced diagnosis is contained in the specimen.
 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-di
     }]
   },
   "status" : "active",
-  "date" : "2026-11-30T08:54:18+00:00",
+  "date" : "2026-12-10T10:46:01+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
