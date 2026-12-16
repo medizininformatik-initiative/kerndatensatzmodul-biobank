@@ -7,8 +7,8 @@
   "status" : "active",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.biobank",
   "ig-ver" : "2027.0.0-ballot",
-  "date" : "Mon, 14 Dec, 2026 21:38:51 +0000",
-  "dateISO8601" : "2026-12-14T21:38:51+00:00",
+  "date" : "Wed, 16 Dec, 2026 15:31:00 +0000",
+  "dateISO8601" : "2026-12-16T15:31:00+00:00",
   "errs" : 51,
   "warnings" : 488,
   "hints" : 2052,
@@ -17,5 +17,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 2460210384
+  "maxMemory" : 2716173544
 }

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="e1421ff3-8179-429f-81fe-2f1ba539869c"/>
+  <id value="1c23d9a3-8c33-4e51-adee-8f5160930979"/>
   <meta>
-    <lastUpdated value="2026-12-14T21:38:51.918+00:00"/>
+    <lastUpdated value="2026-12-16T15:31:00.312+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -166,8 +166,8 @@
         <status value="active"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:a04090d0-46c2-4cd6-9317-f5aa6c00c61b"/>
-          <timestamp value="2026-12-14T21:41:37+00:00"/>
+          <identifier value="urn:uuid:7d238c34-201f-41aa-af9f-b77398fc1da7"/>
+          <timestamp value="2026-12-16T15:33:22+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -395,8 +395,8 @@
         <status value="active"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:a04090d0-46c2-4cd6-9317-f5aa6c00c61b"/>
-          <timestamp value="2026-12-14T21:41:37+00:00"/>
+          <identifier value="urn:uuid:7d238c34-201f-41aa-af9f-b77398fc1da7"/>
+          <timestamp value="2026-12-16T15:33:22+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -624,8 +624,8 @@
         <status value="active"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:a5792dc6-8e4e-4bde-85df-e8bc6e2811fa"/>
-          <timestamp value="2026-12-14T21:41:37+00:00"/>
+          <identifier value="urn:uuid:9a289ebe-5b49-4441-9b36-3bdf0ecef2f6"/>
+          <timestamp value="2026-12-16T15:33:22+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -20736,8 +20736,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:beee3c4d-fdbb-4348-9d62-44fd69de79ea"/>
-          <timestamp value="2026-12-14T21:41:38+00:00"/>
+          <identifier value="urn:uuid:d1831d8b-3030-4553-b423-416c5fe7ee81"/>
+          <timestamp value="2026-12-16T15:33:23+00:00"/>
           <total value="45088"/>
           <offset value="0"/>
           <parameter>
@@ -45823,8 +45823,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:beee3c4d-fdbb-4348-9d62-44fd69de79ea"/>
-          <timestamp value="2026-12-14T21:41:38+00:00"/>
+          <identifier value="urn:uuid:d1831d8b-3030-4553-b423-416c5fe7ee81"/>
+          <timestamp value="2026-12-16T15:33:23+00:00"/>
           <total value="45088"/>
           <offset value="0"/>
           <parameter>
@@ -70910,8 +70910,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:5f5f85c0-ec94-46c0-92bb-9695f978e9b0"/>
-          <timestamp value="2026-12-14T21:41:39+00:00"/>
+          <identifier value="urn:uuid:46a31ab6-5060-4ff2-84fb-f05aef7d8b65"/>
+          <timestamp value="2026-12-16T15:33:23+00:00"/>
           <total value="45088"/>
           <offset value="0"/>
           <parameter>
@@ -76068,8 +76068,8 @@
         <status value="active"/>
         <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:72e0ec9a-9887-4332-a724-7d66b2e56369"/>
-          <timestamp value="2026-12-14T21:41:39+00:00"/>
+          <identifier value="urn:uuid:99422dd1-78dc-4540-966d-9d6ac7e33ce5"/>
+          <timestamp value="2026-12-16T15:33:24+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -76254,8 +76254,8 @@
         <status value="active"/>
         <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:72e0ec9a-9887-4332-a724-7d66b2e56369"/>
-          <timestamp value="2026-12-14T21:41:39+00:00"/>
+          <identifier value="urn:uuid:99422dd1-78dc-4540-966d-9d6ac7e33ce5"/>
+          <timestamp value="2026-12-16T15:33:24+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -76440,8 +76440,8 @@
         <status value="active"/>
         <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:afef9814-b153-4d8d-a8b4-9d06438ab131"/>
-          <timestamp value="2026-12-14T21:41:40+00:00"/>
+          <identifier value="urn:uuid:89113f6d-58a1-4f0e-b622-9fd3519a9553"/>
+          <timestamp value="2026-12-16T15:33:24+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -84495,8 +84495,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:cf16492d-c5d0-4f5f-9828-56aa76f790d6"/>
-          <timestamp value="2026-12-14T21:41:40+00:00"/>
+          <identifier value="urn:uuid:a2363859-94dc-47a0-add6-f54025c724e9"/>
+          <timestamp value="2026-12-16T15:33:25+00:00"/>
           <total value="397"/>
           <offset value="0"/>
           <parameter>
@@ -94507,8 +94507,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:cf16492d-c5d0-4f5f-9828-56aa76f790d6"/>
-          <timestamp value="2026-12-14T21:41:40+00:00"/>
+          <identifier value="urn:uuid:a2363859-94dc-47a0-add6-f54025c724e9"/>
+          <timestamp value="2026-12-16T15:33:25+00:00"/>
           <total value="397"/>
           <offset value="0"/>
           <parameter>
@@ -104519,8 +104519,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:117b9497-fe41-4981-b93d-85ac6aa3bef3"/>
-          <timestamp value="2026-12-14T21:41:41+00:00"/>
+          <identifier value="urn:uuid:5ea6976f-5c22-4900-9f30-681e89186b55"/>
+          <timestamp value="2026-12-16T15:33:25+00:00"/>
           <total value="397"/>
           <offset value="0"/>
           <parameter>
@@ -106695,8 +106695,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:4c786bd8-4c0d-490a-8042-91c2b70edf4b"/>
-          <timestamp value="2026-12-14T21:41:42+00:00"/>
+          <identifier value="urn:uuid:fb8d6935-37d5-4606-8cb0-e286ede7412b"/>
+          <timestamp value="2026-12-16T15:33:25+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -106923,8 +106923,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:4c786bd8-4c0d-490a-8042-91c2b70edf4b"/>
-          <timestamp value="2026-12-14T21:41:42+00:00"/>
+          <identifier value="urn:uuid:fb8d6935-37d5-4606-8cb0-e286ede7412b"/>
+          <timestamp value="2026-12-16T15:33:25+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -107151,8 +107151,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:de0a0189-3085-490a-b028-7f16c16b6a27"/>
-          <timestamp value="2026-12-14T21:41:42+00:00"/>
+          <identifier value="urn:uuid:724af313-4652-49da-b938-63a7ba553b83"/>
+          <timestamp value="2026-12-16T15:33:26+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -109795,8 +109795,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:e5194b0d-f9cd-4a0d-81c8-3966b99629c8"/>
-          <timestamp value="2026-12-14T21:41:43+00:00"/>
+          <identifier value="urn:uuid:d94d734c-a180-4cde-8237-fc5610648b02"/>
+          <timestamp value="2026-12-16T15:33:26+00:00"/>
           <total value="126"/>
           <offset value="0"/>
           <parameter>
@@ -109810,6 +109810,9 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="used-valueset"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -113032,8 +113035,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:e5194b0d-f9cd-4a0d-81c8-3966b99629c8"/>
-          <timestamp value="2026-12-14T21:41:43+00:00"/>
+          <identifier value="urn:uuid:d94d734c-a180-4cde-8237-fc5610648b02"/>
+          <timestamp value="2026-12-16T15:33:26+00:00"/>
           <total value="126"/>
           <offset value="0"/>
           <parameter>
@@ -113047,6 +113050,9 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="used-valueset"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -116269,8 +116275,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:1fe255d2-a7ae-4b5f-859b-1761920c9d7c"/>
-          <timestamp value="2026-12-14T21:41:43+00:00"/>
+          <identifier value="urn:uuid:1a45809a-23c3-4949-852b-146a113168a3"/>
+          <timestamp value="2026-12-16T15:33:26+00:00"/>
           <total value="126"/>
           <offset value="0"/>
           <parameter>
@@ -116284,6 +116290,9 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="used-valueset"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -117066,8 +117075,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:2028fb77-a118-433d-974f-c008b93ca562"/>
-          <timestamp value="2026-12-14T21:41:45+00:00"/>
+          <identifier value="urn:uuid:276067aa-8d7e-4f52-a885-302380e8f630"/>
+          <timestamp value="2026-12-16T15:33:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -117253,8 +117262,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:2028fb77-a118-433d-974f-c008b93ca562"/>
-          <timestamp value="2026-12-14T21:41:45+00:00"/>
+          <identifier value="urn:uuid:276067aa-8d7e-4f52-a885-302380e8f630"/>
+          <timestamp value="2026-12-16T15:33:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -117440,8 +117449,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:79dabd04-2e51-4518-8feb-6eb324365492"/>
-          <timestamp value="2026-12-14T21:41:45+00:00"/>
+          <identifier value="urn:uuid:0c9838fb-0784-4218-a2d9-53abe4d26cde"/>
+          <timestamp value="2026-12-16T15:33:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -137547,8 +137556,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:8da64d87-3313-4e55-a733-758dcbf32a12"/>
-          <timestamp value="2026-12-14T21:41:46+00:00"/>
+          <identifier value="urn:uuid:3dbac758-aa87-453f-91e4-8c7e91773d01"/>
+          <timestamp value="2026-12-16T15:33:28+00:00"/>
           <total value="5095"/>
           <offset value="0"/>
           <parameter>
@@ -162634,8 +162643,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:8da64d87-3313-4e55-a733-758dcbf32a12"/>
-          <timestamp value="2026-12-14T21:41:46+00:00"/>
+          <identifier value="urn:uuid:3dbac758-aa87-453f-91e4-8c7e91773d01"/>
+          <timestamp value="2026-12-16T15:33:28+00:00"/>
           <total value="5095"/>
           <offset value="0"/>
           <parameter>
@@ -187721,8 +187730,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:18f621d0-c223-4be7-a922-6bc8be9b31e6"/>
-          <timestamp value="2026-12-14T21:41:47+00:00"/>
+          <identifier value="urn:uuid:4aa6d172-8521-48aa-99e4-7a1ed45d1181"/>
+          <timestamp value="2026-12-16T15:33:29+00:00"/>
           <total value="5095"/>
           <offset value="0"/>
           <parameter>
@@ -212808,8 +212817,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:87526de3-08c7-41ec-801c-188165bc078c"/>
-          <timestamp value="2026-12-14T21:41:48+00:00"/>
+          <identifier value="urn:uuid:e5670f60-e905-4ff6-bc3e-80785963989b"/>
+          <timestamp value="2026-12-16T15:33:29+00:00"/>
           <total value="1843"/>
           <offset value="0"/>
           <parameter>
@@ -237895,8 +237904,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:87526de3-08c7-41ec-801c-188165bc078c"/>
-          <timestamp value="2026-12-14T21:41:48+00:00"/>
+          <identifier value="urn:uuid:e5670f60-e905-4ff6-bc3e-80785963989b"/>
+          <timestamp value="2026-12-16T15:33:29+00:00"/>
           <total value="1843"/>
           <offset value="0"/>
           <parameter>
@@ -262982,8 +262991,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:60ed0ea9-f49f-46ef-9efa-2f5650d08395"/>
-          <timestamp value="2026-12-14T21:41:48+00:00"/>
+          <identifier value="urn:uuid:27a2e623-df39-4eb4-a937-398b8e550fe9"/>
+          <timestamp value="2026-12-16T15:33:30+00:00"/>
           <total value="1843"/>
           <offset value="0"/>
           <parameter>
@@ -268146,8 +268155,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1e1966a3-f824-4ced-8172-80540de69d1c"/>
-          <timestamp value="2026-12-14T21:41:49+00:00"/>
+          <identifier value="urn:uuid:38d5fa10-8931-47c1-97db-adf3cfd1cc55"/>
+          <timestamp value="2026-12-16T15:33:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -268313,8 +268322,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1e1966a3-f824-4ced-8172-80540de69d1c"/>
-          <timestamp value="2026-12-14T21:41:49+00:00"/>
+          <identifier value="urn:uuid:38d5fa10-8931-47c1-97db-adf3cfd1cc55"/>
+          <timestamp value="2026-12-16T15:33:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -268480,8 +268489,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4f62ab5e-2555-4c0a-b789-6fca4a3e2d7a"/>
-          <timestamp value="2026-12-14T21:41:49+00:00"/>
+          <identifier value="urn:uuid:d2c0e6f5-ecf0-4c99-b1f2-e3beccd2db53"/>
+          <timestamp value="2026-12-16T15:33:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -288567,8 +288576,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:5c35d18a-7d3d-4860-a96f-9de0c204bce7"/>
-          <timestamp value="2026-12-14T21:41:49+00:00"/>
+          <identifier value="urn:uuid:baf756cd-e85f-48a0-a5d8-09d19f4d1a8d"/>
+          <timestamp value="2026-12-16T15:33:31+00:00"/>
           <total value="29284"/>
           <offset value="0"/>
           <parameter>
@@ -288582,6 +288591,9 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="used-valueset"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -313654,8 +313666,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:5c35d18a-7d3d-4860-a96f-9de0c204bce7"/>
-          <timestamp value="2026-12-14T21:41:49+00:00"/>
+          <identifier value="urn:uuid:baf756cd-e85f-48a0-a5d8-09d19f4d1a8d"/>
+          <timestamp value="2026-12-16T15:33:31+00:00"/>
           <total value="29284"/>
           <offset value="0"/>
           <parameter>
@@ -313669,6 +313681,9 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="used-valueset"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -338741,8 +338756,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:b8f45b8f-6a17-4313-b534-9deb41a12382"/>
-          <timestamp value="2026-12-14T21:41:50+00:00"/>
+          <identifier value="urn:uuid:72908c53-fd4e-4604-a113-4d94431b4b79"/>
+          <timestamp value="2026-12-16T15:33:31+00:00"/>
           <total value="29284"/>
           <offset value="0"/>
           <parameter>
@@ -338758,6 +338773,9 @@
             <valueCode value="de"/>
           </parameter>
           <parameter>
+            <name value="used-valueset"/>
+          </parameter>
+          <parameter>
             <name value="system-version"/>
             <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
           </parameter>
@@ -343864,8 +343882,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:4a528e17-8cea-42f8-bacf-348109f690a3"/>
-          <timestamp value="2026-12-14T21:41:51+00:00"/>
+          <identifier value="urn:uuid:dcbfee09-63ac-4575-9636-9e3cac2bbb4e"/>
+          <timestamp value="2026-12-16T15:33:32+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -344005,8 +344023,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:4a528e17-8cea-42f8-bacf-348109f690a3"/>
-          <timestamp value="2026-12-14T21:41:51+00:00"/>
+          <identifier value="urn:uuid:dcbfee09-63ac-4575-9636-9e3cac2bbb4e"/>
+          <timestamp value="2026-12-16T15:33:32+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -344146,8 +344164,8 @@
         <experimental value="false"/>
         <copyright value="This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"/>
         <expansion>
-          <identifier value="urn:uuid:dff511d4-c2f4-451a-84ae-b580016228b1"/>
-          <timestamp value="2026-12-14T21:41:51+00:00"/>
+          <identifier value="urn:uuid:21dd06d5-4366-4ca7-a137-cba2f26ad1e0"/>
+          <timestamp value="2026-12-16T15:33:32+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
