@@ -78,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-ku
     }]
   },
   "status" : "active",
-  "date" : "2026-12-17T11:41:05+00:00",
+  "date" : "2026-12-17T11:48:44+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

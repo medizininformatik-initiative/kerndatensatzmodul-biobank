@@ -35,7 +35,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-fe
   "title" : "MII EX Biobank Feature R5",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T11:41:05+00:00",
+  "date" : "2026-12-17T11:48:44+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

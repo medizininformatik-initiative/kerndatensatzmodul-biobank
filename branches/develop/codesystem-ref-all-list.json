@@ -94,23 +94,23 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
+    "ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.html" : "SPREC 4.0 Long-Term Storage Mapping",
     "ValueSet-mii-vs-biobank-containertyp-sct.html" : "MII VS Biobank Containertyp SCT",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
     "http://hl7.org/fhir/R4/valueset-substance-code.html" : "Substance Code",
-    "ConceptMap-mii-cm-biobank-fixation-type-sprec-sct.html" : "MII CM Biobank Fixation Type SPREC 4.0 SCT",
     "ConceptMap-mii-cm-biobank-sample-type-sprec-sct.html" : "SPREC 4.0 Sample Type Mapping",
-    "ValueSet-mii-vs-biobank-biosafety-level-snomedct.html" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
-    "ConceptMap-mii-cm-biobank-primary-container-sprec-sct.html" : "SPREC 4.0 Primary Container Mapping",
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "ValueSet-mii-vs-biobank-karyotyp-sct.html" : "MII VS Biobank Karyotyp SCT",
     "ValueSet-mii-vs-biobank-body-structures-sct.html" : "MII VS Biobank BodyStructures SCT",
     "ValueSet-mii-vs-biobank-cellline-proliferation.html" : "MII VS Biobank Proliferation Zellinie",
-    "ValueSet-mii-vs-biobank-substance-additive-sct.html" : "MII VS Biobank Substance Additive",
-    "ValueSet-mii-vs-biobank-karyotyp-sct.html" : "MII VS Biobank Karyotyp SCT",
     "ValueSet-mii-vs-biobank-probenart-sct.html" : "MII VS Biobank Probenart SCT",
-    "ValueSet-mii-vs-biobank-laboratory-procedure-sct.html" : "MII VS Biobank Laboratory Procedure SCT",
-    "ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.html" : "SPREC 4.0 Long-Term Storage Mapping",
     "http://hl7.org/fhir/R4/valueset-specimen-collection-method.html" : "FHIR Specimen Collection Method",
+    "ConceptMap-mii-cm-biobank-primary-container-sprec-sct.html" : "SPREC 4.0 Primary Container Mapping",
+    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
+    "ValueSet-mii-vs-biobank-substance-additive-sct.html" : "MII VS Biobank Substance Additive",
+    "ConceptMap-mii-cm-biobank-fixation-type-sprec-sct.html" : "MII CM Biobank Fixation Type SPREC 4.0 SCT",
+    "ValueSet-mii-vs-biobank-laboratory-procedure-sct.html" : "MII VS Biobank Laboratory Procedure SCT",
+    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
+    "ValueSet-mii-vs-biobank-biosafety-level-snomedct.html" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
     "ValueSet-mii-vs-biobank-cellline-morphology-sct.html" : "MII VS Biobank Cellinie Morphology SCT"
   },
   {
@@ -139,7 +139,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
-    "version" : "1.0.0",
+    "version" : "2.0.0",
     "status" : "active",
     "name" : "DataAbsentReason",
     "title" : "DataAbsentReason",
@@ -175,7 +175,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/organization-type",
-    "version" : "2.0.1",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "OrganizationType",
     "title" : "Organization type",
@@ -231,7 +231,7 @@
     "oids" : ["2.16.840.1.113883.18.229"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0371.html" : "hl7VS-additivePreservative"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0371.html" : "hl7VS-additivePreservative"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0373",
@@ -255,7 +255,7 @@
     "oids" : ["2.16.840.1.113883.18.311"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0487.html" : "hl7VS-specimenType"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0487.html" : "hl7VS-specimenType"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0493",
@@ -267,7 +267,7 @@
     "oids" : ["2.16.840.1.113883.18.317"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0493.html" : "hl7VS-specimenCondition"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0493.html" : "hl7VS-specimenCondition"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0916",
@@ -279,7 +279,7 @@
     "oids" : ["2.16.840.1.113883.18.422"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0916.html" : "hl7VS-relevantClincialInformation"
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0916.html" : "hl7VS-relevantClincialInformation"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",

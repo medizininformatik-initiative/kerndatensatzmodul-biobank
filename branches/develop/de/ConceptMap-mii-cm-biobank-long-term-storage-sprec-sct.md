@@ -32,7 +32,7 @@
   "version" : "2027.0.0-ballot",
   "title" : "SPREC 4.0 Long-Term Storage Mapping",
   "status" : "active",
-  "date" : "2026-12-17T11:41:05+00:00",
+  "date" : "2026-12-17T11:48:44+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
