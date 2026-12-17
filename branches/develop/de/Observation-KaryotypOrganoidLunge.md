@@ -1,9 +1,5 @@
 # Karyotyp Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Karyotyp Organoid Lungenbiopsie**
-
 ## Beispiel Observation: Karyotyp Organoid Lungenbiopsie
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Observation Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md)
+Profil: [MII PR Biobank Observation Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md)
 
 **status**: Final
 

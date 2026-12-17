@@ -1,18 +1,6 @@
 # MII PR Biobank Organization Sammlung Biobank - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Organization Sammlung Biobank**
-
 ## Ressourcenprofil: MII PR Biobank Organization Sammlung Biobank 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Organization | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Organization_Sammlung_Biobank |
-
- 
-Darstellung der organisatorischen Daten einer Probensammlung oder Biobank. 
 
 ### Inhalt
 
@@ -25,9 +13,9 @@ Mittels einer Organization wird eine Sammlung/Biobank abgebildet. Dies ist eine 
 
 **Usages:**
 
-* Refer to this Profile: [MII EX Biobank Verwaltende Organisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md)
-* Examples for this Profile: [Biobank Musterstadt](Organization-BiobankMusterstadt.md) and [Mustersammlung](Organization-Mustersammlung.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Refer to this Profil: [MII EX Biobank Verwaltende Organisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md)
+* Examples for this Profil: [Biobank Musterstadt](Organization-BiobankMusterstadt.md) and [Mustersammlung](Organization-Mustersammlung.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-organization.json)
 
@@ -53,33 +41,6 @@ Diese Struktur ist abgeleitet von [Organization](http://hl7.org/fhir/R4/organiza
 
 Diese Struktur ist abgeleitet von [Organization](http://hl7.org/fhir/R4/organization.html) 
 
-** Summary **
-
-Mandatory: 8 elements(2 nested mandatory elements)
- Must-Support: 18 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Adresse, deutsches Basisprofil (http://fhir.de/StructureDefinition/address-de-basis)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/address-de-basis)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-collection-setting-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-collection-setting-extension)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-collection-design-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-collection-design-extension)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/KontaktRolle](StructureDefinition-mii-ex-biobank-kontaktrolle.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Organization.identifier
-* The element 1 is sliced based on the value of Organization.contact
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -97,33 +58,6 @@ Diese Struktur ist abgeleitet von [Organization](http://hl7.org/fhir/R4/organiza
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Organization](http://hl7.org/fhir/R4/organization.html) 
-
-** Summary **
-
-Mandatory: 8 elements(2 nested mandatory elements)
- Must-Support: 18 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Adresse, deutsches Basisprofil (http://fhir.de/StructureDefinition/address-de-basis)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/address-de-basis)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-collection-setting-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-collection-setting-extension)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-collection-design-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-collection-design-extension)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/KontaktRolle](StructureDefinition-mii-ex-biobank-kontaktrolle.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Organization.identifier
-* The element 1 is sliced based on the value of Organization.contact
 
  
 

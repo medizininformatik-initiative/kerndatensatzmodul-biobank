@@ -1,9 +1,5 @@
 # Qualitätsprüfung Buffy-Coat Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Qualitätsprüfung Buffy-Coat Aliquotgruppe**
-
 ## Example Observation: Qualitätsprüfung Buffy-Coat Aliquotgruppe
 
 -------

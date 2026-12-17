@@ -1,9 +1,5 @@
 # DNA Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DNA Aliquotgruppe**
-
 ## Beispiel Specimen: DNA Aliquotgruppe
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
+Profil: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
 
 **MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOTGRUPPE](CodeSystem-mii-cs-biobank-probenebene.md#mii-cs-biobank-probenebene-ALIQUOTGRUPPE) (Aliquotgruppe)
 

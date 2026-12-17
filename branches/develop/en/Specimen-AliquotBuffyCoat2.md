@@ -1,9 +1,5 @@
 # Buffy-Coat Einzelaliquot 50 µl - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Buffy-Coat Einzelaliquot 50 µl**
-
 ## Example Specimen: Buffy-Coat Einzelaliquot 50 µl
 
 -------

@@ -1,18 +1,6 @@
 # mii-sp-biobank-specimen-focus - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-biobank-specimen-focus**
-
 ## SearchParameter: mii-sp-biobank-specimen-focus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/SearchParameter/mii-sp-biobank-specimen-focus | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_SP_Biobank_Specimen_Focus |
-
- 
-Suchparameter für die Specimen-Focus-Extension nach der referenzierten Fokus-Ressource 
 
 
 

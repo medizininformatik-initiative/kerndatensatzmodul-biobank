@@ -1,18 +1,6 @@
 # MII CS Biobank Contact Type - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Biobank Contact Type**
-
 ## CodeSystem: MII CS Biobank Contact Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/ContactType | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-10 | *Computable Name*:MII_CS_Biobank_Contact_Type |
-
- 
-Contact Type for Organization.contact 
 
 This Code system is referenced in the definition of the following value sets:
 

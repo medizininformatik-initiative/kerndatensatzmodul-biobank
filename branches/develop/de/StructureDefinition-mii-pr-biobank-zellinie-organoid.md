@@ -1,23 +1,11 @@
 # MII PR Biobank Specimen Zellinie Organoid - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Specimen Zellinie Organoid**
-
 ## Ressourcenprofil: MII PR Biobank Specimen Zellinie Organoid 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-zellinie-organoid | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Specimen_Zellinie_Organoid |
-
- 
-Abbildung einer MII Zellinie oder Organiods 
 
 **Usages:**
 
-* Examples for this Profile: [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Examples for this Profil: [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-zellinie-organoid.json)
 
@@ -43,18 +31,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-kulturprotokoll](StructureDefinition-mii-ex-biobank-kulturprotokoll.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-modifikationen](StructureDefinition-mii-ex-biobank-modifikationen.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-passagen](StructureDefinition-mii-ex-biobank-anzahl-passagen.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -72,18 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe](StructureDe
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-kulturprotokoll](StructureDefinition-mii-ex-biobank-kulturprotokoll.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-modifikationen](StructureDefinition-mii-ex-biobank-modifikationen.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-passagen](StructureDefinition-mii-ex-biobank-anzahl-passagen.md)
 
  
 

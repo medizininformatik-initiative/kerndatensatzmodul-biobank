@@ -1,8 +1,5 @@
 # Changelog - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Changelog**
-
 ## Changelog
 
 ### Version 2027.0.0-ballot

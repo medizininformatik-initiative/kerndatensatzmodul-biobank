@@ -1,18 +1,6 @@
 # MII PR Biobank Observation Proliferation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Observation Proliferation**
-
 ## Ressourcenprofil: MII PR Biobank Observation Proliferation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-proliferation | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Observation_Proliferation |
-
- 
-Proliferation einer Zelline oder eines Organiods 
 
 ### Inhalt
 
@@ -24,8 +12,8 @@ Mittels einer Observation wird die Proliferation einer Zelllinie oder eines Orga
 
 **Usages:**
 
-* Examples for this Profile: [Observation/ProliferationOrganoidLunge](Observation-ProliferationOrganoidLunge.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Examples for this Profil: [Observation/ProliferationOrganoidLunge](Observation-ProliferationOrganoidLunge.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-observation-proliferation.json)
 
@@ -53,11 +41,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 8 elements
- Must-Support: 13 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,11 +60,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 8 elements
- Must-Support: 13 elements
 
  
 

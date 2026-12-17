@@ -1,22 +1,10 @@
 # MII PR Biobank Specimen Bioprobe Core - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Specimen Bioprobe Core**
-
 ## Ressourcenprofil: MII PR Biobank Specimen Bioprobe Core 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Specimen_Bioprobe_Core |
-
- 
-Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem Profil ab. 
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
+* Derived from this Profil: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-specimen-core.json)
 
@@ -46,42 +34,6 @@ Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.htm
 
 Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.html) 
 
-** Summary **
-
-Mandatory: 9 elements(29 nested mandatory elements)
- Must-Support: 63 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Biobank Substance Additiv (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance)](StructureDefinition-mii-pr-biobank-substance-additiv.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature](StructureDefinition-mii-ex-biobank-feature-r5.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene](StructureDefinition-mii-ex-biobank-ebene.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus](StructureDefinition-mii-ex-biobank-infektiositaetsstatus.md)
-* [http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus](http://hl7.eu/fhir/laboratory/2.0.0/StructureDefinition-specimen-focus.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung](StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.md)
-* [http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-iso21090-PQ-translation.html)
-* [http://hl7.org/fhir/StructureDefinition/quantity-precision](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-quantity-precision.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.type.coding
-* The element 1 is sliced based on the value of Specimen.collection.bodySite.coding
-* The element 1 is sliced based on the value of Specimen.collection.fastingStatus[x]
-* The element 1 is sliced based on the value of Specimen.processing
-* The element 1 is sliced based on the value of Specimen.processing.procedure.coding
-* The element 1 is sliced based on the value of Specimen.processing.time[x]
-* The element 1 is sliced based on the value of Specimen.container.additive[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -103,42 +55,6 @@ Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Specimen](http://hl7.org/fhir/R4/specimen.html) 
-
-** Summary **
-
-Mandatory: 9 elements(29 nested mandatory elements)
- Must-Support: 63 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Biobank Substance Additiv (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance)](StructureDefinition-mii-pr-biobank-substance-additiv.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature](StructureDefinition-mii-ex-biobank-feature-r5.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene](StructureDefinition-mii-ex-biobank-ebene.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus](StructureDefinition-mii-ex-biobank-infektiositaetsstatus.md)
-* [http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus](http://hl7.eu/fhir/laboratory/2.0.0/StructureDefinition-specimen-focus.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung](StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.md)
-* [http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-iso21090-PQ-translation.html)
-* [http://hl7.org/fhir/StructureDefinition/quantity-precision](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-quantity-precision.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.type.coding
-* The element 1 is sliced based on the value of Specimen.collection.bodySite.coding
-* The element 1 is sliced based on the value of Specimen.collection.fastingStatus[x]
-* The element 1 is sliced based on the value of Specimen.processing
-* The element 1 is sliced based on the value of Specimen.processing.procedure.coding
-* The element 1 is sliced based on the value of Specimen.processing.time[x]
-* The element 1 is sliced based on the value of Specimen.container.additive[x]
 
  
 

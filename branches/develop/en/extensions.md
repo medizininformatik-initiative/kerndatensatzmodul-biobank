@@ -1,8 +1,5 @@
 # Extensions - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Extensions**
-
 ## Extensions
 
 The extensions of this module, grouped by the profile in which they are used. The technical structure of each extension can be found on its artifact page.

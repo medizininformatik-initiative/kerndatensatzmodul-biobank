@@ -1,17 +1,6 @@
 # MII EX Biobank Diagnose - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Biobank Diagnose**
-
 ## Extension: MII EX Biobank Diagnosis 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Diagnose | *Version*:2027.0.0-ballot |
-| Active as of 2026-12-16 | *Computable Name*:MII_EX_Biobank_Diagnose |
-
-This extension allows expressing that material with the referenced diagnosis is contained in the specimen.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -89,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-di
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T15:21:10+00:00",
+  "date" : "2026-12-17T11:41:05+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

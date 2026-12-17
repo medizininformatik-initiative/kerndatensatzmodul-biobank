@@ -1,19 +1,6 @@
 # MII CM Biobank Primary Container SPREC 4.0 SCT - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Biobank Primary Container SPREC 4.0 SCT**
-
 ## ConceptMap: MII CM Biobank Primary Container SPREC 4.0 SCT 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ConceptMap/mii-cm-biobank-primary-container-sprec-sct | *Version*:2027.0.0-ballot |
-| Active as of 2026-12-16 | *Computable Name*: |
-| **Copyright/Legal**: This concept map includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement. It also includes content from SPREC 4.0, https://doi.org/10.1089/bio.2024.0010 | |
-
- 
-Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwendeten SNOMED CT Codes. 
 
 
 
@@ -45,7 +32,7 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
   "version" : "2027.0.0-ballot",
   "title" : "SPREC 4.0 Primary Container Mapping",
   "status" : "active",
-  "date" : "2026-12-16T15:21:10+00:00",
+  "date" : "2026-12-17T11:41:05+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -70,7 +57,27 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "ACD",
       "display" : "Acid citrate dextrose",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "75399008",
+          "display" : "Citric acid (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "412546005",
+          "display" : "Sodium citrate (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "67079006",
+          "display" : "Glucose (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "11713004",
+          "display" : "Water (substance)"
+        }]
       }]
     },
     {
@@ -93,14 +100,49 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "CPD",
       "display" : "Citrate phosphate dextrose",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "412546005",
+          "display" : "Sodium citrate (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "259296007",
+          "display" : "Phosphate (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "67079006",
+          "display" : "Glucose (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "11713004",
+          "display" : "Water (substance)"
+        }]
       }]
     },
     {
       "code" : "CIF",
       "display" : "Citrate fluoride",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "412546005",
+          "display" : "Sodium citrate (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "372639009",
+          "display" : "Fluoride (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "11713004",
+          "display" : "Water (substance)"
+        }]
       }]
     },
     {
@@ -133,14 +175,24 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "CSV",
       "display" : "Aldehyde-based stabilizer for CTCs",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "768750002",
+          "display" : "Product containing aldehyde (product)"
+        }]
       }]
     },
     {
       "code" : "EDG",
       "display" : "EDTA and gel",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "69519002",
+          "display" : "Ethylenediamine tetra-acetate (substance)"
+        }]
       }]
     },
     {
@@ -174,7 +226,12 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "HIR",
       "display" : "Hirudin",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "414407009",
+          "display" : "Hirudin (substance)"
+        }]
       }]
     },
     {
@@ -259,7 +316,17 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "PED",
       "display" : "Potassium EDTA",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "69519002",
+          "display" : "Ethylenediamine tetra-acetate (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "88480006",
+          "display" : "Potassium (substance)"
+        }]
       }]
     },
     {
@@ -275,14 +342,24 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "PI1",
       "display" : "S8820 protease inhibitor tablets or equivalent",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "372528003",
+          "display" : "Substance with protease inhibitor mechanism of action (substance)"
+        }]
       }]
     },
     {
       "code" : "PIX",
       "display" : "Protease inhibitors",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "372528003",
+          "display" : "Substance with protease inhibitor mechanism of action (substance)"
+        }]
       }]
     },
     {
@@ -312,7 +389,17 @@ Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwende
       "code" : "SED",
       "display" : "Sodium EDTA",
       "target" : [{
-        "equivalence" : "unmatched"
+        "equivalence" : "unmatched",
+        "product" : [{
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "39972003",
+          "display" : "Sodium (substance)"
+        },
+        {
+          "property" : "http://hl7.org/fhir/StructureDefinition/Specimen#Specimen.container.additive[x]",
+          "value" : "69519002",
+          "display" : "Ethylenediamine tetra-acetate (substance)"
+        }]
       }]
     },
     {

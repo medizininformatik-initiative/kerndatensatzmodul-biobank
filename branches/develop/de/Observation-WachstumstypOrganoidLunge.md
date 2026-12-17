@@ -1,9 +1,5 @@
 # Wachstumstyp Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Wachstumstyp Organoid Lungenbiopsie**
-
 ## Beispiel Observation: Wachstumstyp Organoid Lungenbiopsie
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Observation Wachstumstyp](StructureDefinition-mii-pr-biobank-observation-wachstumstyp.md)
+Profil: [MII PR Biobank Observation Wachstumstyp](StructureDefinition-mii-pr-biobank-observation-wachstumstyp.md)
 
 **status**: Final
 

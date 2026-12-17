@@ -1,18 +1,6 @@
 # MII PR Biobank Substance Additiv - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Substance Additiv**
-
 ## Ressourcenprofil: MII PR Biobank Substance Additiv 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Substance_Additiv |
-
- 
-Abbildung eines Additives, das zu einer Probe hinzugefügt werden kann 
 
 ### Inhalt
 
@@ -24,9 +12,9 @@ Mittels einer Substance wird ein Additiv abgebildet.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md)
-* Examples for this Profile: [Substance/Heparin](Substance-Heparin.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Refer to this Profil: [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md)
+* Examples for this Profil: [Substance/Heparin](Substance-Heparin.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-substance-additiv.json)
 
@@ -54,10 +42,6 @@ Diese Struktur ist abgeleitet von [Substance](http://hl7.org/fhir/R4/substance.h
 
 Diese Struktur ist abgeleitet von [Substance](http://hl7.org/fhir/R4/substance.html) 
 
-** Summary **
-
-Must-Support: 7 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,10 +61,6 @@ Diese Struktur ist abgeleitet von [Substance](http://hl7.org/fhir/R4/substance.h
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Substance](http://hl7.org/fhir/R4/substance.html) 
-
-** Summary **
-
-Must-Support: 7 elements
 
  
 

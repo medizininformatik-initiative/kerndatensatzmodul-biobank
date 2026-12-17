@@ -1,9 +1,5 @@
 # Musterprobe Gewebe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Musterprobe Gewebe**
-
 ## Example Specimen: Musterprobe Gewebe
 
 -------
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
 
-**MII EX Biobank Verwaltende Organisation**: [Organization Mustersammlung](Organization-Mustersammlung.md)
+**MII EX Biobank Verwaltende Organisation**: [Mustersammlung](Organization-Mustersammlung.md)
 
 **MII EX Biobank Diagnose**: [Diagnose/mii-exa-test-data-patient-1-diagnose-1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Diagnose/mii-exa-test-data-patient-1-diagnose-1)
 
@@ -37,7 +33,7 @@ Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-s
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | - | **Extension** | **Collected[x]** | **Method** | **BodySite** | **FastingStatus[x]** |
-| * |  | 2018-06-08 15:34:00+0100 | Needle biopsy of lung (procedure) | Structure of apex of left lung (body structure) | No display for Duration (value: 4; system: http://unitsofmeasure.org; code: h) |
+| * |  | 2018-06-08 15:34:00+0100 | Needle biopsy of lung (procedure) | Structure of apex of left lung (body structure) | 4 h (Details: UCUM codeh = 'h') |
 
 > **processing****MII EX Biobank Temperaturbedingungen**: 15-25 °C**Sample storage temperature**: Room temperature**procedure**: Storage of specimen (procedure)**time**: 2018-06-08 15:34:00+0100 --> 2018-06-08 15:46:00+0100
 

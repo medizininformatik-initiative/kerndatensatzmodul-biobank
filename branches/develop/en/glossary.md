@@ -1,9 +1,5 @@
 # Glossary - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Glossary**
-
 ## Glossary
 
 This page explains how certain terms are used in the context of this implementation guide. The definitions reflect the consensus of the module team, but may be used differently by individual sites or other groups.

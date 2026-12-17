@@ -1,24 +1,12 @@
 # MII PR Biobank Specimen Bioprobe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Specimen Bioprobe**
-
 ## Ressourcenprofil: MII PR Biobank Specimen Bioprobe 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Specimen | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Specimen_Bioprobe |
-
- 
-Abbildung einer MII Bioprobe 
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Biobank Specimen Zellinie Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md)
-* Examples for this Profile: [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md)... Show 3 more, [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md) and [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Derived from this Profil: [MII PR Biobank Specimen Zellinie Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md)
+* Examples for this Profil: [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md)... Show 3 more, [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md) and [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-specimen.json)
 
@@ -46,20 +34,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](Struct
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](StructureDefinition-mii-pr-biobank-specimen-core.md) 
 
-** Summary **
-
-Mandatory: 2 elements(5 nested mandatory elements)
- Must-Support: 10 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Diagnose](StructureDefinition-mii-ex-biobank-diagnose.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/VerwaltendeOrganisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-aliquots](StructureDefinition-mii-ex-biobank-anzahl-aliquots.md)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-storage-temperature-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-storage-temperature-extension)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -79,20 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](Struct
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](StructureDefinition-mii-pr-biobank-specimen-core.md) 
-
-** Summary **
-
-Mandatory: 2 elements(5 nested mandatory elements)
- Must-Support: 10 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Diagnose](StructureDefinition-mii-ex-biobank-diagnose.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/VerwaltendeOrganisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-aliquots](StructureDefinition-mii-ex-biobank-anzahl-aliquots.md)
-* [https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-storage-temperature-extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-storage-temperature-extension)
 
  
 

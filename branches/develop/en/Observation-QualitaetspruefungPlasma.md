@@ -1,9 +1,5 @@
 # Qualitätsprüfung Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Qualitätsprüfung Plasma Aliquotgruppe**
-
 ## Example Observation: Qualitätsprüfung Plasma Aliquotgruppe
 
 -------

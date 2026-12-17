@@ -1,18 +1,6 @@
 # MII PR Biobank Observation Proliferation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Biobank Observation Proliferation**
-
 ## Resource Profile: MII PR Biobank Observation Proliferation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-proliferation | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-10 | *Computable Name*:MII_PR_Biobank_Observation_Proliferation |
-
- 
-Proliferation of a cell line or organoid 
 
 ### Content
 
@@ -31,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

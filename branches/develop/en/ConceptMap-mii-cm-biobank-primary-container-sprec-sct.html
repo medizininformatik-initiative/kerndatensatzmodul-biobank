@@ -4,6 +4,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -21,9 +22,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +49,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +65,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"17.46"}
     h3,h4,h5,h6{--heading-prefix:"17.46"}</style>
@@ -139,10 +142,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Biobank</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
@@ -155,7 +158,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -268,9 +271,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -283,6 +287,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -290,7 +295,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>MII CM Biobank Primary Container SPREC 4.0  SCT</b></li>
@@ -309,6 +314,7 @@
 <div class="col-12">
   <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Biobank - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
+
 
 
 
@@ -351,13 +357,20 @@
 
   </h2>
 
-  <table class="colsi">
+  <table class="colsi" data-fhir="generated">
 
     <tr>
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ConceptMap/mii-cm-biobank-primary-container-sprec-sct<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ConceptMap/mii-cm-biobank-primary-container-sprec-sct"/></span>
       </td>
       <td><i>Version</i>:
       <span class="copy-text">2027.0.0-ballot<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ConceptMap/mii-cm-biobank-primary-container-sprec-sct|2027.0.0-ballot"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
       </td>
     </tr>
 
@@ -369,13 +382,13 @@
 
 
 
-      <td colspan="4">
+      <td colspan="5">
         
           Active
           
 
             as of 
-2026-12-16
+2026-12-17
 
           
         
@@ -391,17 +404,17 @@
 
 
     <tr>
-      <td colspan="5"><p><em>Copyright/Legal</em>: This concept map includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement. It also includes content from SPREC 4.0, https://doi.org/10.1089/bio.2024.0010</p>
+      <td colspan="6" data-fhir="generated"><p><em>Copyright/Legal</em>: This concept map includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement. It also includes content from SPREC 4.0, https://doi.org/10.1089/bio.2024.0010</p>
 </td>
     </tr>
 
   </table>
 
 
-<p>
+<div data-fhir="generated">
 <p>Mapping der SPREC 4.0 Primary-Container-Containertypen auf die im Modul verwendeten SNOMED CT Codes.</p>
 
-</p>
+</div>
 
 
   <!-- insert intro if present -->
@@ -416,7 +429,7 @@
   
 
 
-  <div data-fhir="generated"><p class="res-header-id"/><a name="mii-cm-biobank-primary-container-sprec-sct"> </a><a name="hcmii-cm-biobank-primary-container-sprec-sct"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><p>This mapping does not specify any particular context of use.</p><br/><p>Mapping from <code>http://www.isber.org/sprec/type-of-primary-container</code> to <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED CT (all versions)</a></p><table class="grid"><tr><td colspan="2"><b>Source Concept Details</b></td><td><b>Relationship</b></td><td colspan="3"><b>Target Concept Details</b></td><td><b>Comment</b></td></tr><tr><td colspan="2"><b>Codes</b> from http://www.isber.org/sprec/type-of-primary-container</td><td/><td colspan="2"><b>Codes</b> from <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html" title="http://snomed.info/sct">SNOMED CT (all versions)</a></td><td><b>Specimen#Specimen.container.additive[x]</b></td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">ACD</td><td style="border-left-width: 0px">Acid citrate dextrose</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CAT</td><td style="border-left-width: 0px; border-bottom-style: none">Serum separator tube without clot activator</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702256007</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, no additive (physical objec)</td><td/><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702278000</td><td style="border-left-width: 0px">Evacuated blood collection tube, no additive and metal-free (physical object)</td><td/><td>Use only for metal-free evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CPD</td><td style="border-left-width: 0px">Citrate phosphate dextrose</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CIF</td><td style="border-left-width: 0px">Citrate fluoride</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">CPT</td><td style="border-left-width: 0px">Cell Preparation Tube citrate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706052002</td><td style="border-left-width: 0px">Evacuated blood collection tube (physical object)</td><td>59351004</td><td/></tr><tr><td style="border-right-width: 0px">CPH</td><td style="border-left-width: 0px">Cell Preparation Tube heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706052002</td><td style="border-left-width: 0px">Evacuated blood collection tube (physical object)</td><td>372877000</td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CSV</td><td style="border-left-width: 0px">Aldehyde-based stabilizer for CTCs</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">EDG</td><td style="border-left-width: 0px">EDTA and gel</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">GLS</td><td style="border-left-width: 0px">Glass</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">76123001</td><td style="border-left-width: 0px">Glass tube, device (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">HEP</td><td style="border-left-width: 0px">Lithium heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702284002</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin (physical object)</td><td>85899009</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">HIR</td><td style="border-left-width: 0px">Hirudin</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">LHB</td><td style="border-left-width: 0px">Lithium heparin and rubber plug</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702284002</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin (physical object)</td><td>85899009</td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">LHG</td><td style="border-left-width: 0px; border-bottom-style: none">Lithium heparin and gel</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">767390000</td><td style="border-left-width: 0px">Evacuated blood collection tube with heparin lithium and gel separator (physical object)</td><td/><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none; border-bottom-style: none"/><td style="border-left-width: 0px; border-top-style: none; border-bottom-style: none"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702285001</td><td style="border-left-width: 0px">Sterile lithium heparin non-evacuated blood collection tube with gel separator (physical object)</td><td/><td>Use only for sterile non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702300005</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin/gel separator, non-sterile (physical object)</td><td>85899009</td><td>Use only for non-sterile non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">ORG</td><td style="border-left-width: 0px">Oragene collection container or equivalent</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">706058003</td><td style="border-left-width: 0px">Secretory specimen container (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">OMN</td><td style="border-left-width: 0px">Stool collection container with DNA stabilizer</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706047007</td><td style="border-left-width: 0px">Fecal specimen container (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">PAX</td><td style="border-left-width: 0px">PAXgene blood RNA</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702280006</td><td style="border-left-width: 0px">Evacuated blood collection tube, ribonucleic acid stabilizer (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PED</td><td style="border-left-width: 0px">Potassium EDTA</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">PET</td><td style="border-left-width: 0px">Polyethylene tube sterile</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">702269006:840560000=71463006</td><td style="border-left-width: 0px">|General specimen container, no additive, sterile (physical object)|:|Has compositional material| = |Polyethylene (substance)|</td><td/><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PI1</td><td style="border-left-width: 0px">S8820 protease inhibitor tablets or equivalent</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PIX</td><td style="border-left-width: 0px">Protease inhibitors</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">PPS</td><td style="border-left-width: 0px">Polypropylene tube sterile</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">702269006:840560000=256633009</td><td style="border-left-width: 0px">General specimen container, no additive, sterile (physical object)|:|Has compositional material| = |Polypropylene (substance)|</td><td/><td/></tr><tr><td style="border-right-width: 0px">SCI</td><td style="border-left-width: 0px">Sodium citrate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702296009</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, sodium citrate (physical object)</td><td>412546005</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">SED</td><td style="border-left-width: 0px">Sodium EDTA</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">SHP</td><td style="border-left-width: 0px">Sodium heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">767382000</td><td style="border-left-width: 0px">Evacuated blood collection tube with heparin sodium (physical object) </td><td>50045009</td><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">SPO</td><td style="border-left-width: 0px">Sodium fluoride/potassium oxalate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702287009</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, potassium oxalate/sodium fluoride (physical object) </td><td>6910009</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">SST</td><td style="border-left-width: 0px; border-bottom-style: none">Serum separator tube with clot activator</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">702297000</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, clot activator (physical object) </td><td/><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#narrower" title="narrower">narrower</a></td><td style="border-right-width: 0px">767384004</td><td style="border-left-width: 0px">Evacuated blood collection tube with clot activator (physical object) </td><td/><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">TEM</td><td style="border-left-width: 0px">Tempus tube</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702280006</td><td style="border-left-width: 0px">Evacuated blood collection tube, ribonucleic acid stabilizer (physical object)</td><td/><td/></tr></table></div>
+  <div data-fhir="generated"><p class="res-header-id"/><a name="mii-cm-biobank-primary-container-sprec-sct"> </a><a name="hcmii-cm-biobank-primary-container-sprec-sct"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><p>This mapping does not specify any particular context of use.</p><br/><p>Mapping from <code>http://www.isber.org/sprec/type-of-primary-container</code> to<a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED CT (all versions)</a></p><table class="grid"><tr><td colspan="2"><b>Source Concept Details</b></td><td><b>Relationship</b></td><td colspan="3"><b>Target Concept Details</b></td><td><b>Comment</b></td></tr><tr><td colspan="2"><b>Codes</b> from http://www.isber.org/sprec/type-of-primary-container</td><td/><td colspan="2"><b>Codes</b> from <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html" title="http://snomed.info/sct">SNOMED CT (all versions)</a></td><td><b>Specimen#Specimen.container.additive[x]</b></td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">ACD</td><td style="border-left-width: 0px">Acid citrate dextrose</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CAT</td><td style="border-left-width: 0px; border-bottom-style: none">Serum separator tube without clot activator</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702256007</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, no additive (physical objec)</td><td/><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702278000</td><td style="border-left-width: 0px">Evacuated blood collection tube, no additive and metal-free (physical object)</td><td/><td>Use only for metal-free evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CPD</td><td style="border-left-width: 0px">Citrate phosphate dextrose</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CIF</td><td style="border-left-width: 0px">Citrate fluoride</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">CPT</td><td style="border-left-width: 0px">Cell Preparation Tube citrate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706052002</td><td style="border-left-width: 0px">Evacuated blood collection tube (physical object)</td><td>59351004</td><td/></tr><tr><td style="border-right-width: 0px">CPH</td><td style="border-left-width: 0px">Cell Preparation Tube heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706052002</td><td style="border-left-width: 0px">Evacuated blood collection tube (physical object)</td><td>372877000</td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">CSV</td><td style="border-left-width: 0px">Aldehyde-based stabilizer for CTCs</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">EDG</td><td style="border-left-width: 0px">EDTA and gel</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">GLS</td><td style="border-left-width: 0px">Glass</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">76123001</td><td style="border-left-width: 0px">Glass tube, device (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">HEP</td><td style="border-left-width: 0px">Lithium heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702284002</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin (physical object)</td><td>85899009</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">HIR</td><td style="border-left-width: 0px">Hirudin</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">LHB</td><td style="border-left-width: 0px">Lithium heparin and rubber plug</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702284002</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin (physical object)</td><td>85899009</td><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">LHG</td><td style="border-left-width: 0px; border-bottom-style: none">Lithium heparin and gel</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">767390000</td><td style="border-left-width: 0px">Evacuated blood collection tube with heparin lithium and gel separator (physical object)</td><td/><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none; border-bottom-style: none"/><td style="border-left-width: 0px; border-top-style: none; border-bottom-style: none"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702285001</td><td style="border-left-width: 0px">Sterile lithium heparin non-evacuated blood collection tube with gel separator (physical object)</td><td/><td>Use only for sterile non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702300005</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, lithium heparin/gel separator, non-sterile (physical object)</td><td>85899009</td><td>Use only for non-sterile non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">ORG</td><td style="border-left-width: 0px">Oragene collection container or equivalent</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">706058003</td><td style="border-left-width: 0px">Secretory specimen container (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">OMN</td><td style="border-left-width: 0px">Stool collection container with DNA stabilizer</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">706047007</td><td style="border-left-width: 0px">Fecal specimen container (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px">PAX</td><td style="border-left-width: 0px">PAXgene blood RNA</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702280006</td><td style="border-left-width: 0px">Evacuated blood collection tube, ribonucleic acid stabilizer (physical object)</td><td/><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PED</td><td style="border-left-width: 0px">Potassium EDTA</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">PET</td><td style="border-left-width: 0px">Polyethylene tube sterile</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">702269006:840560000=71463006</td><td style="border-left-width: 0px">|General specimen container, no additive, sterile (physical object)|:|Has compositional material| = |Polyethylene (substance)|</td><td/><td/></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PI1</td><td style="border-left-width: 0px">S8820 protease inhibitor tablets or equivalent</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">PIX</td><td style="border-left-width: 0px">Protease inhibitors</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">PPS</td><td style="border-left-width: 0px">Polypropylene tube sterile</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-equivalent" title="equivalent">is equivalent to</a></td><td style="border-right-width: 0px">702269006:840560000=256633009</td><td style="border-left-width: 0px">General specimen container, no additive, sterile (physical object)|:|Has compositional material| = |Polypropylene (substance)|</td><td/><td/></tr><tr><td style="border-right-width: 0px">SCI</td><td style="border-left-width: 0px">Sodium citrate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702296009</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, sodium citrate (physical object)</td><td>412546005</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">SED</td><td style="border-left-width: 0px">Sodium EDTA</td><td colspan="4" style="background-color: #efefef">(not mapped)</td></tr><tr><td style="border-right-width: 0px">SHP</td><td style="border-left-width: 0px">Sodium heparin</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">767382000</td><td style="border-left-width: 0px">Evacuated blood collection tube with heparin sodium (physical object) </td><td>50045009</td><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">SPO</td><td style="border-left-width: 0px">Sodium fluoride/potassium oxalate</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702287009</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, potassium oxalate/sodium fluoride (physical object) </td><td>6910009</td><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-bottom-style: none">SST</td><td style="border-left-width: 0px; border-bottom-style: none">Serum separator tube with clot activator</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">702297000</td><td style="border-left-width: 0px">Non-evacuated blood collection tube, clot activator (physical object) </td><td/><td>Use only for non-evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px; border-top-style: none"/><td style="border-top-style: none; border-left-width: 0px"/><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-narrower" title="narrower">maps to narrower concept</a></td><td style="border-right-width: 0px">767384004</td><td style="border-left-width: 0px">Evacuated blood collection tube with clot activator (physical object) </td><td/><td>Use only for evacuated blood collection tubes.</td></tr><tr><td style="border-right-width: 0px">TEM</td><td style="border-left-width: 0px">Tempus tube</td><td><a href="http://hl7.org/fhir/R4/codesystem-concept-map-equivalence.html#concept-map-equivalence-wider" title="wider">maps to wider concept</a></td><td style="border-right-width: 0px">702280006</td><td style="border-left-width: 0px">Evacuated blood collection tube, ribonucleic acid stabilizer (physical object)</td><td/><td/></tr></table></div>
 
   <!-- insert notes if present -->
   
@@ -436,9 +449,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -447,7 +462,11 @@
 
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.biobank#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Wed, Dec 16, 2026 15:21+0000">2026-12-16</span>
+          Generated 
+  <span title="2026-12-17 11:41:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -457,9 +476,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -470,10 +488,25 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

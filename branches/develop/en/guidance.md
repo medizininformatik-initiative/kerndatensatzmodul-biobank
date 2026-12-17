@@ -1,8 +1,5 @@
 # Guidance - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 This page describes the module's application scenarios; the subpages cover individual aspects in more depth:

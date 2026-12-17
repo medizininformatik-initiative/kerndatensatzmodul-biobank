@@ -1,9 +1,5 @@
 # Musterprobe flüssig - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Musterprobe flüssig**
-
 ## Example Specimen: Musterprobe flüssig
 
 -------
@@ -16,7 +12,7 @@ Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-s
 
 **MII EX Biobank Ebene**: [MII CS Biobank Probenebene: PRIMÄRPROBE](CodeSystem-mii-cs-biobank-probenebene.md#mii-cs-biobank-probenebene-PRIM.196RPROBE) (Primärprobe)
 
-**MII EX Biobank Verwaltende Organisation**: [Organization Mustersammlung](Organization-Mustersammlung.md)
+**MII EX Biobank Verwaltende Organisation**: [Mustersammlung](Organization-Mustersammlung.md)
 
 **identifier**: `https://biobank.uk-musterstadt.de/fhir/sid/proben`/12345
 

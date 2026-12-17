@@ -1,9 +1,5 @@
 # Mustersammlung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Mustersammlung**
-
 ## Beispiel Organization: Mustersammlung
 
 -------
@@ -12,24 +8,22 @@
 
 -------
 
-Profile: [MII PR Biobank Organization Sammlung Biobank](StructureDefinition-mii-pr-biobank-organization.md)
+Profil: [MII PR Biobank Organization Sammlung Biobank](StructureDefinition-mii-pr-biobank-organization.md)
 
-**Description extension**: Sammlung mit im Rahmen der Versorgung gewonnenen Proben.
+Mustersammlung
 
-**Sample Collection Setting Extension**: Routine health care setting
+-------
 
-**Collection Design Extension**: Longitudinal cohort
-
-**name**: Mustersammlung
-
-**partOf**: [Organization Biobank Musterstadt](Organization-BiobankMusterstadt.md)
-
-### Contacts
-
-| | | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| - | **Extension** | **Purpose** | **Name** | **Telecom** | **Address** |
-| * |  | Research | Tina Musterfrau | [musterfrau@biobank.uk-musterstadt.de](mailto:musterfrau@biobank.uk-musterstadt.de) | Musterweg 10 Musterstadt 00000 |
+| | |
+| :--- | :--- |
+| Part Of: | [Biobank Musterstadt (http://www.bbmri-eric.eu/#de-12345)](Organization-BiobankMusterstadt.md) |
+| Research: | * Tina Musterfrau 
+* [musterfrau@biobank.uk-musterstadt.de](mailto:musterfrau@biobank.uk-musterstadt.de)
+* Musterweg 10 Musterstadt 00000 
+ |
+| [Description extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension) | Sammlung mit im Rahmen der Versorgung gewonnenen Proben. |
+| [Collection Design Extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-collection-design-extension) | Longitudinal cohort |
+| [Sample Collection Setting Extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-sample-collection-setting-extension) | Routine health care setting |
 
 
 

@@ -1,8 +1,5 @@
 # Code Systems - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 Wherever possible, terminologies and unique codes conforming to international standards shall be used.

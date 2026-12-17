@@ -1,18 +1,6 @@
 # MII PR Biobank Observation Qualitätsprüfung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Observation Qualitätsprüfung**
-
 ## Ressourcenprofil: MII PR Biobank Observation Qualitätsprüfung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-qualitaetspruefung | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Observation_Qualitaetspruefung |
-
- 
-Art und Ergebnis einer an einer Probe, einer Zelline oder einem Organiod durchgeführten Qualitätsprüfung 
 
 ### Inhalt
 
@@ -25,8 +13,8 @@ Mittels einer Observation werden durchgeführte Qualitätsprüfungen, z.B. Messu
 
 **Usages:**
 
-* Examples for this Profile: [Observation/QualitaetspruefungBuffyCoat](Observation-QualitaetspruefungBuffyCoat.md) and [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Examples for this Profil: [Observation/QualitaetspruefungBuffyCoat](Observation-QualitaetspruefungBuffyCoat.md) and [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.json)
 
@@ -54,19 +42,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 7 elements(6 nested mandatory elements)
- Must-Support: 18 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -86,19 +61,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 7 elements(6 nested mandatory elements)
- Must-Support: 18 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
 
  
 

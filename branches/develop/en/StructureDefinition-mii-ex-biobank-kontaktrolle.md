@@ -1,17 +1,6 @@
 # MII EX Biobank Rolle des Kontaktes - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Biobank Rolle des Kontaktes**
-
 ## Extension: MII EX Biobank Contact Role 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/KontaktRolle | *Version*:2027.0.0-ballot |
-| Active as of 2026-12-16 | *Computable Name*:MII_EX_Biobank_KontaktRolle |
-
-This extension allows specifying the role of the contact person in the specimen-managing organization, e.g., Principal Investigator, Director, etc.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -89,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-ko
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T15:21:10+00:00",
+  "date" : "2026-12-17T11:41:05+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

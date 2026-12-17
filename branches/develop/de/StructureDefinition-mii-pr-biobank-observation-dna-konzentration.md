@@ -1,18 +1,6 @@
 # MII PR Biobank Observation DNA Konzentration - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Observation DNA Konzentration**
-
 ## Ressourcenprofil: MII PR Biobank Observation DNA Konzentration 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-dna-konzentration | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_PR_Biobank_Observation_DNA_Konzentration |
-
- 
-Die DNA-Konzentration einer Probe 
 
 ### Inhalt
 
@@ -24,8 +12,8 @@ Mittels einer Observation kann die Konzentration von DNA in einer Probe angegebe
 
 **Usages:**
 
-* Examples for this Profile: [Observation/DNAConcentrationObs1](Observation-DNAConcentrationObs1.md)
-* CapabilityStatements using this Profile: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
+* Examples for this Profil: [Observation/DNAConcentrationObs1](Observation-DNAConcentrationObs1.md)
+* CapabilityStatements using this Profil: [MII CPS Biobank CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.biobank|current/StructureDefinition/StructureDefinition-mii-pr-biobank-observation-dna-konzentration.json)
 
@@ -53,11 +41,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements
- Must-Support: 11 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,11 +60,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 6 elements
- Must-Support: 11 elements
 
  
 

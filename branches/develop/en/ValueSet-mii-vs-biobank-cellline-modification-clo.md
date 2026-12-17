@@ -1,18 +1,6 @@
 # MII VS Biobank Cellline Modification CLO - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Biobank Cellline Modification CLO**
-
 ## ValueSet: MII VS Biobank Cellline Modification CLO 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-cellline-modification-clo | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-10 | *Computable Name*:MII_VS_Biobank_Cellline_Modification_CLO |
-
- 
-Value Set for Types of Cell Line Modifications (CLO) 
 
  **References** 
 

@@ -1,9 +1,5 @@
 # Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Plasma Aliquotgruppe**
-
 ## Example Specimen: Plasma Aliquotgruppe
 
 -------
@@ -26,7 +22,7 @@ Profile: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-s
 
 **subject**: [Patient/mii-exa-test-data-patient-1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Patient/mii-exa-test-data-patient-1)
 
-**parent**: [Specimen: extension = Primärprobe (MII CS Biobank Probenebene#PRIMÄRPROBE),->Organization Mustersammlung; identifier = https://biobank.uk-musterstadt.de/fhir/sid/proben#12345; status = available; type = Venous blood specimen (specimen); receivedTime = 2018-06-07 15:50:00+0100](Specimen-MusterprobeFluessig.md)
+**parent**: [Specimen: extension = Primärprobe (MII CS Biobank Probenebene#PRIMÄRPROBE),->Mustersammlung; identifier = https://biobank.uk-musterstadt.de/fhir/sid/proben#12345; status = available; type = Venous blood specimen (specimen); receivedTime = 2018-06-07 15:50:00+0100](Specimen-MusterprobeFluessig.md)
 
 ### Collections
 

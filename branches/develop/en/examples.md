@@ -1,8 +1,5 @@
 # Examples - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 > This overview was newly written during the migration; the source listed the examples per profile page.

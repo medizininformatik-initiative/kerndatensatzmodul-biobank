@@ -1,18 +1,6 @@
 # mii-sp-biobank-infektiositaetsstatus - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-biobank-infektiositaetsstatus**
-
 ## SearchParameter: mii-sp-biobank-infektiositaetsstatus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/SearchParameter/mii-sp-biobank-infektiositaetsstatus | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_SP_Biobank_Infektiositaetsstatus |
-
- 
-Suchparameter für den Infektiositätsstatus (Extension) an Specimen 
 
 
 

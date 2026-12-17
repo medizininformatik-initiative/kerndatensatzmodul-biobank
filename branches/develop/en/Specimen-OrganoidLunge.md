@@ -1,9 +1,5 @@
 # Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Organoid Lungenbiopsie**
-
 ## Example Specimen: Organoid Lungenbiopsie
 
 -------
@@ -31,9 +27,28 @@ Profile: [MII PR Biobank Specimen Zellinie Organoid](StructureDefinition-mii-pr-
 
 **subject**: [Patient/mii-exa-test-data-patient-1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Patient/mii-exa-test-data-patient-1)
 
-**parent**: 
+**parent**: [Specimen: extension = ->Mustersammlung,->Diagnose/mii-exa-test-data-patient-1-diagnose-1,Aliquotgruppe (MII CS Biobank Probenebene#ALIQUOTGRUPPE); identifier = https://biobank.uk-musterstadt.de/fhir/sid/proben#6789; status = available; type = Specimen from lung obtained by needle biopsy (specimen); receivedTime = 2018-06-08 15:43:00+0100](Specimen-MusterprobeGewebe.md)
 
-**Exception Generating Narrative: Cannot invoke "org.hl7.fhir.r5.renderers.utils.ResourceWrapper.fhirType()" because "resource" is null **
+### Collections
+
+| | |
+| :--- | :--- |
+| - | **Collected[x]** |
+| * | 2018-06-08 15:34:00+0100 |
+
+### Processings
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| - | **Extension** | **Procedure** | **Time[x]** |
+| * |  | Storage of specimen (procedure) | 2018-06-20 10:00:00+0100 --> 2018-06-27 10:00:00+0100 |
+
+### Containers
+
+| | | |
+| :--- | :--- | :--- |
+| - | **Type** | **SpecimenQuantity** |
+| * | Tube, device (physical object) | 1 ml (Details: UCUM codeml = 'ml') |
 
 
 

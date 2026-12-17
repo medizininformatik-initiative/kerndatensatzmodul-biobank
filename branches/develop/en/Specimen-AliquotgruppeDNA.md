@@ -1,9 +1,5 @@
 # DNA Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DNA Aliquotgruppe**
-
 ## Example Specimen: DNA Aliquotgruppe
 
 -------

@@ -1,9 +1,5 @@
 # Biobank Musterstadt - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Biobank Musterstadt**
-
 ## Example Organization: Biobank Musterstadt
 
 -------
@@ -14,18 +10,17 @@
 
 Profile: [MII PR Biobank Organization Sammlung Biobank](StructureDefinition-mii-pr-biobank-organization.md)
 
-**Description extension**: Biobank des Krankenhauses Musterstadt.
+Biobank Musterstadt (http://www.bbmri-eric.eu/#de-12345)
 
-**identifier**: `http://www.bbmri-eric.eu/`/de-12345
+-------
 
-**name**: Biobank Musterstadt
-
-### Contacts
-
-| | | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| - | **Extension** | **Purpose** | **Name** | **Telecom** | **Address** |
-| * |  | Research | Max Mustermann | [mustermann@biobank.uk-musterstadt.de](mailto:mustermann@biobank.uk-musterstadt.de) | Musterstrasse 3 Musterstadt 00000 |
+| | |
+| :--- | :--- |
+| Research: | * Max Mustermann 
+* [mustermann@biobank.uk-musterstadt.de](mailto:mustermann@biobank.uk-musterstadt.de)
+* Musterstrasse 3 Musterstadt 00000 
+ |
+| [Description extension](https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/StructureDefinition/miabis-organization-description-extension) | Biobank des Krankenhauses Musterstadt. |
 
 
 

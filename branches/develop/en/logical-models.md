@@ -1,8 +1,5 @@
 # Logical Models - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Logical Models**
-
 ## Logical Models
 
 The official version of the information model for the core data set module biospecimen data is available here as a FHIR logical model: [MII LM Biobank](StructureDefinition-Biobank.md)
@@ -76,7 +73,7 @@ Note that the logical model aims purely at representing the data elements and th
 | `Probensammlung-Biobank.Sammlungstyp` | Typ der Sammlung/Biobank gemäß BBMRI ERIC Directory Werteliste | `Biobank.extension[collectionSetting] / Biobank.extension[collectionDesign]` |
 | `Probensammlung-Biobank.besteht-aus` | Verknüpfung der Teilsammlungen | `Biobank.partOf` |
 
-#### Further specimen properties
+### Further specimen properties
 
 | | | |
 | :--- | :--- | :--- |

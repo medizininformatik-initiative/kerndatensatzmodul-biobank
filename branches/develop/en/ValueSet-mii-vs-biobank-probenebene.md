@@ -1,18 +1,6 @@
 # MII VS Biobank Probenebene - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Biobank Probenebene**
-
 ## ValueSet: MII VS Biobank Probenebene 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-10 | *Computable Name*:MII_VS_Biobank_Probenebene |
-
- 
-Value Set for specimen hierarchy levels in Biobanking 
 
  **References** 
 
