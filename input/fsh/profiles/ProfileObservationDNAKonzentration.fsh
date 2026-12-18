@@ -25,7 +25,7 @@ Description: "Die DNA-Konzentration einer Probe"
 //Profile
 
 * code 1..1 MS
-* code = $LOINC#72496-3 "DNA double strand [Mass/volume] in Specimen"
+* code = $loinc#72496-3 "DNA double strand [Mass/volume] in Specimen"
 * code.coding 1..1 MS
 * code.coding.system 1..1 MS
 * code.coding.code 1..1 MS

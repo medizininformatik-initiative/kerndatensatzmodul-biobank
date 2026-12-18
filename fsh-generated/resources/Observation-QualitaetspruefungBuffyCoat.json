@@ -11,7 +11,8 @@
       {
         "code": "386404008",
         "system": "http://snomed.info/sct",
-        "display": "Quality monitoring (procedure)"
+        "display": "Quality monitoring (procedure)",
+        "version": "http://snomed.info/sct/11000274103/version/20261115"
       }
     ]
   },
@@ -31,6 +32,7 @@
           {
             "code": "401297005",
             "system": "http://snomed.info/sct",
+            "version": "http://snomed.info/sct/11000274103/version/20261115",
             "display": "Hemolysis screening test (procedure)"
           }
         ]

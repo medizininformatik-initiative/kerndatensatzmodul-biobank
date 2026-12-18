@@ -7,7 +7,7 @@ Description: "Proliferationstatus einer Zellinie/eines Organoids"
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date
 * insert LicenseCodeableCCBY40
-* insert SNOMED_Copyright
+* insert SnomedLicense
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^experimental = false
 * ^description = "Value Set for Proliferation Status of Cell Lines/Organoids"

@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",

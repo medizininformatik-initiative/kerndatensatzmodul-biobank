@@ -70,15 +70,15 @@
         {
           "valueRange": {
             "low": {
+              "unit": "°C",
               "system": "http://unitsofmeasure.org",
               "code": "Cel",
-              "unit": "°C",
               "value": 15
             },
             "high": {
+              "unit": "°C",
               "system": "http://unitsofmeasure.org",
               "code": "Cel",
-              "unit": "°C",
               "value": 25
             }
           },
@@ -100,8 +100,8 @@
       "procedure": {
         "coding": [
           {
-            "code": "1186936003",
             "system": "http://snomed.info/sct",
+            "code": "1186936003",
             "display": "Storage of specimen (procedure)"
           },
           {

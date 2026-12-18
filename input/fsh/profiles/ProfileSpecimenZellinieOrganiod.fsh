@@ -16,7 +16,7 @@ Description: "Abbildung einer MII Zellinie oder Organiods"
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date
 * insert Publisher
-* insert LicenseCodeableCCBY40
+
 * id MS
 * meta MS
 * meta.source MS

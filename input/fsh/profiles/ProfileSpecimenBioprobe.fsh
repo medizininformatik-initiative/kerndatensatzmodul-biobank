@@ -1,6 +1,6 @@
 //Head
 Profile: MII_PR_Biobank_Specimen_Bioprobe
-Parent: MII_PR_Biobank_Specimen_Bioprobe_Core
+Parent: https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore
 Id: mii-pr-biobank-specimen
 Title: "MII PR Biobank Specimen Bioprobe"
 Description: "Abbildung einer MII Bioprobe"
@@ -17,7 +17,7 @@ Description: "Abbildung einer MII Bioprobe"
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date
 * insert Publisher
-* insert LicenseCodeableCCBY40
+
 * id MS
 * meta MS
 * meta.source MS

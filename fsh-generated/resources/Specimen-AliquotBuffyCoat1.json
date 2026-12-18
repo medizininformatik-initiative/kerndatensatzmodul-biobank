@@ -61,15 +61,15 @@
         {
           "valueRange": {
             "low": {
+              "unit": "°C",
               "system": "http://unitsofmeasure.org",
               "code": "Cel",
-              "unit": "°C",
               "value": -196
             },
             "high": {
+              "unit": "°C",
               "system": "http://unitsofmeasure.org",
               "code": "Cel",
-              "unit": "°C",
               "value": -150
             }
           },

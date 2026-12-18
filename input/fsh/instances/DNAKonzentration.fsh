@@ -4,7 +4,7 @@ Title: "DNA Konzentration Aliquot"
 Usage: #example
 
 * status = #final
-* code = $LOINC#72496-3 "DNA double strand [Mass/volume] in Specimen"
+* code = $loinc#72496-3 "DNA double strand [Mass/volume] in Specimen"
 * focus = Reference(AliquotgruppeDNA)
 * valueQuantity.value = 40
 * valueQuantity.unit = "ng/µL"
