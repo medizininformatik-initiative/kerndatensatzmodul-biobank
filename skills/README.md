@@ -23,15 +23,9 @@ pull request targeting `dev`.
 | [`fhir-ig-analysis/`](fhir-ig-analysis/SKILL.md) | Measures and compares Implementation Guides read-only — scope, complexity, hygiene, duplication, maturity. Was `skills/ig-analyze` + `scripts/ig-stats.py`. | [`agent-skills`](https://github.com/forschungsgruppe-digital-health/agent-skills) |
 | [`fhir-ig-translation/`](fhir-ig-translation/SKILL.md) | Sets up a guide's translation supplements — translate from the default language or harvest a published rendering. Was `skills/ig-translate` + `scripts/ig-translate.sh`. | [`agent-skills`](https://github.com/forschungsgruppe-digital-health/agent-skills) |
 
-These are **copies**, vendored at a pinned ref. Editing one here is drift: the next pull request
-fails the check. Fix them in the catalog, cut a catalog release, then bump the pin here.
-
-| | |
-| --- | --- |
-| The pin | [`../skills-lock.json`](../skills-lock.json) — `ref` per skill, written by the catalog's own installer |
-| Refresh / verify | `scripts/sync-skills.sh` · `scripts/sync-skills.sh --check` (fails on drift) |
-| CI | [`sync-skills.yml`](../.github/workflows/sync-skills.yml) — drift check on every pull request, weekly repair PR |
-| Bump the pin | `scripts/sync-skills.sh --ref vX.Y.Z`, one reviewable diff; the weekly dependency check proposes it |
+These are **copies** of a catalog release; [`../skills-lock.json`](../skills-lock.json) records which
+one. Do not edit them here: fix them in the catalog. Module template v1.0.2 no longer ships the script
+and workflow that kept them in step, so nothing checks or updates them automatically.
 
 **Why vendored rather than only documented:** "Use this template" copies tracked files and fetches
 nothing, and an agent can only invoke a skill that is present on disk. A pointer alone would remove
@@ -49,8 +43,7 @@ npx skills add "$CATALOG" --skill mii-ig-migration --agent claude-code codex --g
 ```
 
 Pin with the `/tree/<ref>` form — `owner/repo@v0.15.1` does *not* pin: in that CLI `@` introduces a
-skill *name*, and the install silently comes from the default branch. Inside this checkout use
-`scripts/sync-skills.sh` instead, which runs the same installer at the pinned ref with `--copy`.
+skill *name*, and the install silently comes from the default branch.
 
 ## Skills never install other skills
 
