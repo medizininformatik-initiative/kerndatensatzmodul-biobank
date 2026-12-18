@@ -1,4 +1,4 @@
-# MII CM Biobank Long-Term Storage SPREC 4.0 SCT - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII CM Biobank Long-Term Storage SPREC 4.0 SCT - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## ConceptMap: MII CM Biobank Long-Term Storage SPREC 4.0 SCT 
 
@@ -29,10 +29,10 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ConceptMap/mii-cm-biobank-long-term-storage-sprec-sct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "title" : "SPREC 4.0 Long-Term Storage Mapping",
   "status" : "active",
-  "date" : "2026-12-17T13:51:28+00:00",
+  "date" : "2026-12-18T13:51:35+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,4 +1,4 @@
-# MII CS Biobank Contact Type - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII CS Biobank Contact Type - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## CodeSystem: MII CS Biobank Contact Type 
 
@@ -40,7 +40,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/ContactType",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_CS_Biobank_Contact_Type",
   "_name" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Security and Privacy - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Security and Privacy - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Security and Privacy
 

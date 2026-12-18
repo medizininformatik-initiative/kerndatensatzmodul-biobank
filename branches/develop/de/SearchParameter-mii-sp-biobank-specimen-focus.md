@@ -1,4 +1,4 @@
-# mii-sp-biobank-specimen-focus - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# mii-sp-biobank-specimen-focus - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## SearchParameter: mii-sp-biobank-specimen-focus 
 
@@ -18,7 +18,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -58,7 +58,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/SearchParameter/mii-sp-biobank-specimen-focus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_SP_Biobank_Specimen_Focus",
   "status" : "active",
   "experimental" : false,

@@ -1,4 +1,4 @@
-# CRISPR TP53 Knockout Protokoll - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# CRISPR TP53 Knockout Protokoll - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel DocumentReference: CRISPR TP53 Knockout Protokoll
 

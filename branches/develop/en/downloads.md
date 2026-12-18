@@ -1,4 +1,4 @@
-# Downloads - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Downloads - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Downloads
 

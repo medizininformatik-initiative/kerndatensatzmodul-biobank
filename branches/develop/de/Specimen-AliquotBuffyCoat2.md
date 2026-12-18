@@ -1,4 +1,4 @@
-# Buffy-Coat Einzelaliquot 50 µl - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Buffy-Coat Einzelaliquot 50 µl - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Specimen: Buffy-Coat Einzelaliquot 50 µl
 
@@ -10,7 +10,7 @@
 
 Profil: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
 
-**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOT](CodeSystem-mii-cs-biobank-probenebene.md#mii-cs-biobank-probenebene-ALIQUOT) (Aliquot)
+**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOT](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/CodeSystem-mii-cs-biobank-probenebene.html#mii-cs-biobank-probenebene-ALIQUOT) (Aliquot)
 
 **identifier**: `https://biobank.uk-musterstadt.de/fhir/sid/proben`/12345-BC-2
 

@@ -1,4 +1,4 @@
-# Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Specimen: Plasma Aliquotgruppe
 
@@ -10,7 +10,7 @@
 
 Profil: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md)
 
-**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOTGRUPPE](CodeSystem-mii-cs-biobank-probenebene.md#mii-cs-biobank-probenebene-ALIQUOTGRUPPE) (Aliquotgruppe)
+**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOTGRUPPE](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/CodeSystem-mii-cs-biobank-probenebene.html#mii-cs-biobank-probenebene-ALIQUOTGRUPPE) (Aliquotgruppe)
 
 **MII EX Biobank Anzahl Aliquots**: 4
 

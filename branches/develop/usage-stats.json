@@ -1,67 +1,9 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.biobank",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0-rc",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
-    {
-      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature",
-      "title": "MII EX Biobank Feature R5",
-      "types": [
-        "CodeableConcept",
-        "string",
-        "base64Binary",
-        "boolean",
-        "canonical",
-        "code",
-        "date",
-        "dateTime",
-        "decimal",
-        "id",
-        "instant",
-        "integer",
-        "markdown",
-        "oid",
-        "positiveInt",
-        "string",
-        "time",
-        "unsignedInt",
-        "uri",
-        "url",
-        "uuid",
-        "Address",
-        "Age",
-        "Annotation",
-        "Attachment",
-        "CodeableConcept",
-        "Coding",
-        "ContactPoint",
-        "Count",
-        "Distance",
-        "Duration",
-        "HumanName",
-        "Identifier",
-        "Money",
-        "Period",
-        "Quantity",
-        "Range",
-        "Ratio",
-        "Reference",
-        "SampledData",
-        "Signature",
-        "Timing",
-        "ContactDetail",
-        "Contributor",
-        "DataRequirement",
-        "Expression",
-        "ParameterDefinition",
-        "RelatedArtifact",
-        "TriggerDefinition",
-        "UsageContext",
-        "Dosage",
-        "Meta"
-      ]
-    },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Diagnose",
       "title": "MII EX Biobank Diagnose",
@@ -70,28 +12,10 @@
       ]
     },
     {
-      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung",
-      "title": "MII EX Biobank Einstellung Blutversorgung",
-      "types": [
-        "dateTime"
-      ]
-    },
-    {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/KontaktRolle",
       "title": "MII EX Biobank Rolle des Kontaktes",
       "types": [
         "string"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen",
-      "title": "MII EX Biobank Temperaturbedingungen",
-      "types": [
-        "Range",
-        "string",
-        "Extension",
-        "Quantity",
-        "Quantity"
       ]
     },
     {
@@ -113,20 +37,6 @@
       "title": "MII EX Biobank Anzahl Passagen",
       "types": [
         "integer"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene",
-      "title": "MII EX Biobank Ebene",
-      "types": [
-        "Coding"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus",
-      "title": "MII EX Biobank Infektiositätsstatus",
-      "types": [
-        "CodeableConcept"
       ]
     },
     {
@@ -216,12 +126,6 @@
         "title": "MII PR Biobank Specimen Zellinie Organoid"
       }
     ],
-    "Substance": [
-      {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance",
-        "title": "MII PR Biobank Substance Additiv"
-      }
-    ],
     "Observation": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-dna-konzentration",
@@ -257,25 +161,31 @@
       "Specimen"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
       "CapabilityStatement",
@@ -288,7 +198,8 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
       "ImplementationGuide",
-      "SearchParameter"
+      "SearchParameter",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
       "CapabilityStatement.rest.resource",
@@ -300,7 +211,8 @@
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"
@@ -328,10 +240,12 @@
       "Specimen.collection.quantity"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
-      "ImplementationGuide"
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -355,10 +269,7 @@
       "StructureDefinition.name",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
-      "StructureDefinition.title",
-      "ValueSet.description",
-      "ValueSet.name",
-      "ValueSet.title"
+      "StructureDefinition.title"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
       "ImplementationGuide.definition"
@@ -414,10 +325,10 @@
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-passagen": [
       "Specimen"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene": [
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level": [
       "Specimen"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus": [
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene": [
       "Specimen"
     ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-kulturprotokoll": [

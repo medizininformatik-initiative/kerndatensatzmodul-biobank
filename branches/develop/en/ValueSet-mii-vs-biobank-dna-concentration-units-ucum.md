@@ -1,4 +1,4 @@
-# MII VS Biobank DNA Concentration Units UCUM - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII VS Biobank DNA Concentration Units UCUM - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## ValueSet: MII VS Biobank DNA Concentration Units UCUM 
 
@@ -48,7 +48,7 @@ No Expansion for this valueset (Unsupported Code System Version)
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-dna-concentration-units-ucum",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_VS_Biobank_DNA_Concentration_Units_UCUM",
   "title" : "MII VS Biobank DNA Concentration Units UCUM",
   "status" : "active",

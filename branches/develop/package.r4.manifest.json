@@ -1,6 +1,6 @@
 {
-  "version" : "2027.0.0-ballot",
-  "date" : "20261217135128",
+  "version" : "2027.0.0-rc",
+  "date" : "20261218135135",
   "notForPublication" : true,
   "name" : "de.medizininformatikinitiative.kerndatensatz.biobank.r4"
 }

@@ -1,4 +1,4 @@
-# Needle Biopsy Lung - Biobank - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Needle Biopsy Lung - Biobank - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Example ServiceRequest: Needle Biopsy Lung - Biobank
 

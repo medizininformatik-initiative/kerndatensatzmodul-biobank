@@ -35,7 +35,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.biobank"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot"/>
+      <valueString value="2027.0.0-rc"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank"/>
@@ -121,7 +121,7 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0-rc"/>
   <name value="MII_IG_Biobank_DE"/>
   <title value="MII IG Kerndatensatz-Modul Biobank"/>
   <status value="active"/>
@@ -156,15 +156,15 @@
     <packageId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
     <version value="2027.0.0"/>
   </dependsOn>
+  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
+    <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
+    <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
+    <version value="2027.0.0"/>
+  </dependsOn>
   <dependsOn id="eu_miabis_r4">
     <uri value="https://fhir.miabis.bbmri-eric.eu"/>
     <packageId value="eu.miabis.r4"/>
     <version value="1.3.0"/>
-  </dependsOn>
-  <dependsOn id="hl7_fhir_eu_laboratory">
-    <uri value="http://hl7.eu/fhir/laboratory/ImplementationGuide/hl7.fhir.eu.laboratory"/>
-    <packageId value="hl7.fhir.eu.laboratory"/>
-    <version value="2.0.0"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_crmi">
     <uri value="http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi"/>
@@ -203,7 +203,7 @@
         <valueCode value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="ballot"/>
+        <valueString value="release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -645,7 +645,7 @@
         <reference value="Substance/Heparin"/>
       </reference>
       <name value="Heparin"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -736,17 +736,6 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="CodeSystem"/>
-      </extension>
-      <reference>
-        <reference value="CodeSystem/mii-cs-biobank-probenebene"/>
-      </reference>
-      <name value="MII CS Biobank Probenebene"/>
-      <description value="Codes um die Probenebene anzugeben"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
@@ -783,50 +772,6 @@
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-ex-biobank-ebene"/>
-      </reference>
-      <name value="MII EX Biobank Ebene"/>
-      <description value="Mittels dieser Extension kann ausgedrückt werden, welcher Probenebene dieses Specimen zuzuordnen ist."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-biobank-einstellung-blutversorgung"/>
-      </reference>
-      <name value="MII EX Biobank Einstellung Blutversorgung"/>
-      <description value="Zeitpunkt der Einstellung der Bluversorgung während der Entnahme. Wird z.B. für die Berechnung der kalten bzw. warem Ischämiezeiten benötigt."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-biobank-feature-r5"/>
-      </reference>
-      <name value="MII EX Biobank Feature R5"/>
-      <description value="Die Extension ermöglicht es im Specimen das feature aus R5 zu nutzen."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-biobank-infektiositaetsstatus"/>
-      </reference>
-      <name value="MII EX Biobank Infektiositätsstatus"/>
-      <description value="Extension zur Angabe des Infektiositätsstatus einer Probe anhand der Biosafety-Level-Einstufung (BSL-1 bis BSL-4, SNOMED CT) bzw. der Angabe, dass keine Infektionsgefahr bekannt ist."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
         <reference value="StructureDefinition/mii-ex-biobank-kulturprotokoll"/>
       </reference>
       <name value="MII EX Biobank Kulturprotokoll"/>
@@ -842,17 +787,6 @@
       </reference>
       <name value="MII EX Biobank Rolle des Kontaktes"/>
       <description value="Mittels dieser Extension soll die Rolle der Kontaktperson in der probenverwaltenden Organisation angegeben werden, z.B. Principal Investigator, Direktor usw."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-biobank-temperaturbedingungen"/>
-      </reference>
-      <name value="MII EX Biobank Temperaturbedingungen"/>
-      <description value="Um zu einer Verabeitung oder Lagerung die jeweils herrschenden Temperaturbedingungen (in °C) anzugeben soll diese Extension verwendet werden. Dabei soll nach Möglichkeit immer ein Wertebereich inkl. oberer und unterer Grenze angegeben werden."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -970,54 +904,10 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-pr-biobank-specimen-core"/>
-      </reference>
-      <name value="MII PR Biobank Specimen Bioprobe Core"/>
-      <description value="Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem Profil ab."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
         <reference value="StructureDefinition/mii-pr-biobank-zellinie-organoid"/>
       </reference>
       <name value="MII PR Biobank Specimen Zellinie Organoid"/>
       <description value="Abbildung einer MII Zellinie oder Organiods"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-biobank-substance-additiv"/>
-      </reference>
-      <name value="MII PR Biobank Substance Additiv"/>
-      <description value="Abbildung eines Additives, das zu einer Probe hinzugefügt werden kann"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-biobank-biosafety-level-snomedct"/>
-      </reference>
-      <name value="MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]"/>
-      <description value="ValueSet zur Auswahl der Biosafety-Level-Einstufung einer Probe (SNOMED CT), inklusive eines Codes für 'keine Infektionsgefahr bekannt'."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-biobank-body-structures-sct"/>
-      </reference>
-      <name value="MII VS Biobank BodyStructures SCT"/>
-      <description value="Value Set for Specimen Collection Body Structures (SNOMED CT)"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1047,17 +937,6 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-biobank-containertyp-sct"/>
-      </reference>
-      <name value="MII VS Biobank Containertyp SCT"/>
-      <description value="Value Set for Container Types (SNOMED CT)"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
         <reference value="ValueSet/mii-vs-biobank-dna-concentration-units-ucum"/>
       </reference>
       <name value="MII VS Biobank DNA Concentration Units UCUM"/>
@@ -1080,54 +959,10 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-biobank-laboratory-procedure-sct"/>
-      </reference>
-      <name value="MII VS Biobank Laboratory Procedure SCT"/>
-      <description value="Value Set for Specimen Processing Laboratory Procedures (SNOMED CT)"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-biobank-probenart-sct"/>
-      </reference>
-      <name value="MII VS Biobank Probenart SCT"/>
-      <description value="Value Set for Sample Types (SNOMED CT)"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-biobank-probenebene"/>
-      </reference>
-      <name value="MII VS Biobank Probenebene"/>
-      <description value="Value Set for specimen hierarchy levels in Biobanking"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
         <reference value="ValueSet/mii-vs-biobank-cellline-proliferation"/>
       </reference>
       <name value="MII VS Biobank Proliferation Zellinie"/>
       <description value="Value Set for Proliferation Status of Cell Lines/Organoids"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
-        <reference value="ValueSet/mii-vs-biobank-substance-additive-sct"/>
-      </reference>
-      <name value="MII VS Biobank Substance Additive"/>
-      <description value="Value Set for Substance Additives (SNOMED CT)"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

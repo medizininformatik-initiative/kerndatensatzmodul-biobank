@@ -1,4 +1,4 @@
-# MII PR Biobank Observation DNA Konzentration - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII PR Biobank Observation DNA Konzentration - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Resource Profile: MII PR Biobank Observation DNA Konzentration 
 
@@ -52,7 +52,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-biobank-ob
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-dna-konzentration",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_PR_Biobank_Observation_DNA_Konzentration",
   "_name" : {
     "extension" : [{

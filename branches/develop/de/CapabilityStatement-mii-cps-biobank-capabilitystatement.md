@@ -1,4 +1,4 @@
-# MII CPS Biobank CapabilityStatement - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII CPS Biobank CapabilityStatement - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## CapabilityStatement: MII CPS Biobank CapabilityStatement 
 
@@ -31,7 +31,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_CPS_Biobank_CapabilityStatement",
   "title" : "MII CPS Biobank CapabilityStatement",
   "status" : "active",

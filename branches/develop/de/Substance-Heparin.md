@@ -1,4 +1,4 @@
-# Heparin - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Heparin - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Substance: Heparin
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md)
+Profil: [MII PR Biobank Substance Additiv](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-substance-additiv.html)
 
 **code**: Heparin (substance)
 

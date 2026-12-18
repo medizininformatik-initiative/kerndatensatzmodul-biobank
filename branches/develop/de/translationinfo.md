@@ -1,4 +1,4 @@
-# Hinweise zur Übersetzung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Hinweise zur Übersetzung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Hinweise zur Übersetzung
 

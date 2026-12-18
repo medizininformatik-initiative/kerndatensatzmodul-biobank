@@ -1,4 +1,4 @@
-# DNA Konzentration Aliquot - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# DNA Konzentration Aliquot - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Observation: DNA Konzentration Aliquot
 

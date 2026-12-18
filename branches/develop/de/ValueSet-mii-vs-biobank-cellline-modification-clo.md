@@ -1,4 +1,4 @@
-# MII VS Biobank Cellline Modification CLO - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII VS Biobank Cellline Modification CLO - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## ValueSet: MII VS Biobank Cellline Modification CLO 
 
@@ -11,6 +11,8 @@
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -46,7 +48,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-cellline-modification-clo",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_VS_Biobank_Cellline_Modification_CLO",
   "title" : "MII VS Biobank Cellline Modification CLO",
   "status" : "active",

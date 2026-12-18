@@ -1,4 +1,4 @@
-# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Anleitung für Implementierende
 

@@ -1,4 +1,4 @@
-# Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Specimen: Organoid Lungenbiopsie
 

@@ -1,4 +1,4 @@
-# Qualitätsprüfung Buffy-Coat Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Qualitätsprüfung Buffy-Coat Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Observation: Qualitätsprüfung Buffy-Coat Aliquotgruppe
 
@@ -37,6 +37,7 @@ Profil: [MII PR Biobank Observation Qualitätsprüfung](StructureDefinition-mii-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "386404008",
       "display" : "Quality monitoring (procedure)"
     }]
@@ -56,6 +57,7 @@ Profil: [MII PR Biobank Observation Qualitätsprüfung](StructureDefinition-mii-
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "401297005",
         "display" : "Hemolysis screening test (procedure)"
       }]

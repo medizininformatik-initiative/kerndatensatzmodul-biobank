@@ -1,4 +1,4 @@
-# MII_LM_Biobank - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII_LM_Biobank - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Logical Model: MII_LM_Biobank 
 
@@ -33,10 +33,10 @@ Other representations of profile: [CSV](../StructureDefinition-Biobank.csv), [Ex
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/LogicalModel/Biobank",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_LM_Biobank",
   "status" : "active",
-  "date" : "2026-12-17T13:51:28+00:00",
+  "date" : "2026-12-18T13:51:35+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,4 +1,4 @@
-# Musterprobe Gewebe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Musterprobe Gewebe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Specimen: Musterprobe Gewebe
 
@@ -14,7 +14,7 @@ Profil: [MII PR Biobank Specimen Bioprobe](StructureDefinition-mii-pr-biobank-sp
 
 **MII EX Biobank Diagnose**: [Diagnose/mii-exa-test-data-patient-1-diagnose-1](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Diagnose/mii-exa-test-data-patient-1-diagnose-1)
 
-**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOTGRUPPE](CodeSystem-mii-cs-biobank-probenebene.md#mii-cs-biobank-probenebene-ALIQUOTGRUPPE) (Aliquotgruppe)
+**MII EX Biobank Ebene**: [MII CS Biobank Probenebene: ALIQUOTGRUPPE](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/CodeSystem-mii-cs-biobank-probenebene.html#mii-cs-biobank-probenebene-ALIQUOTGRUPPE) (Aliquotgruppe)
 
 **identifier**: `https://biobank.uk-musterstadt.de/fhir/sid/proben`/6789
 

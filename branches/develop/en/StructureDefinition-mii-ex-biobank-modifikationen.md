@@ -1,4 +1,4 @@
-# MII EX Biobank Zelllinien-Modifikation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII EX Biobank Zelllinien-Modifikation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Extension: MII EX Biobank Cell Line Modification 
 
@@ -48,7 +48,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-mo
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-modifikationen",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_EX_Biobank_Modifikationen",
   "_name" : {
     "extension" : [{
@@ -78,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-mo
     }]
   },
   "status" : "active",
-  "date" : "2026-12-17T13:51:28+00:00",
+  "date" : "2026-12-18T13:51:35+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,4 +1,4 @@
-# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## MII ImplementationGuide Ressource
 
@@ -30,6 +30,10 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 
 
 
+
+
+
+
 > **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-biobank/blob/main/sushi-config.yaml) (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) liest ausschließlich die **eigene** Abhängigkeitsliste dieses Leitfadens; ohne direkten Pin würde jeder Build stillschweigend das jeweils aktuellste THO-/Extensions-Release injizieren — eine allein im MII-Meta-Paket gepinnte Version kann den Build nicht steuern (verifiziert im Publisher-Quellcode des gepinnten Release). Eine wöchentliche Prüfung warnt, wenn diese beiden Pins von den Vorgaben des gepinnten Meta-Pakets abweichen; die von einem konkreten Build verwendeten Versionen stehen in dessen `qa-versions.json`.
 
 ### Globale Profile
@@ -44,7 +48,7 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.3.0/CodeSystem-ISO3166Part1.html): [ConceptMap/mii-cm-biobank-fixation-type-sprec-sct](ConceptMap-mii-cm-biobank-fixation-type-sprec-sct.md), [ConceptMap/mii-cm-biobank-long-term-storage-sprec-sct](ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.md)... Show 46 more, [ConceptMap/mii-cm-biobank-primary-container-sprec-sct](ConceptMap-mii-cm-biobank-primary-container-sprec-sct.md), [ConceptMap/mii-cm-biobank-sample-type-sprec-sct](ConceptMap-mii-cm-biobank-sample-type-sprec-sct.md), [MII_CPS_Biobank_CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md), [MII_CS_Biobank_Contact_Type](CodeSystem-mii-cs-biobank-contact-type.md), [MII_CS_Biobank_Probenebene](CodeSystem-mii-cs-biobank-probenebene.md), [MII_EX_Biobank_Anzahl_Aliquots](StructureDefinition-mii-ex-biobank-anzahl-aliquots.md), [MII_EX_Biobank_Anzahl_Passagen](StructureDefinition-mii-ex-biobank-anzahl-passagen.md), [MII_EX_Biobank_Diagnose](StructureDefinition-mii-ex-biobank-diagnose.md), [MII_EX_Biobank_Ebene](StructureDefinition-mii-ex-biobank-ebene.md), [MII_EX_Biobank_Einstellung_Blutversorgung](StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.md), [MII_EX_Biobank_Feature_R5](StructureDefinition-mii-ex-biobank-feature-r5.md), [MII_EX_Biobank_Infektiositaetsstatus](StructureDefinition-mii-ex-biobank-infektiositaetsstatus.md), [MII_EX_Biobank_KontaktRolle](StructureDefinition-mii-ex-biobank-kontaktrolle.md), [MII_EX_Biobank_Kulturprotokoll](StructureDefinition-mii-ex-biobank-kulturprotokoll.md), [MII_EX_Biobank_Modifikationen](StructureDefinition-mii-ex-biobank-modifikationen.md), [MII_EX_Biobank_Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md), [MII_EX_Biobank_Verwaltende_Organisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md), [MII_IG_Biobank_DE](index.md), [MII_LM_Biobank](StructureDefinition-Biobank.md), [MII_PR_Biobank_Observation_DNA_Konzentration](StructureDefinition-mii-pr-biobank-observation-dna-konzentration.md), [MII_PR_Biobank_Observation_Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md), [MII_PR_Biobank_Observation_Morphologie](StructureDefinition-mii-pr-biobank-observation-morphologie.md), [MII_PR_Biobank_Observation_Proliferation](StructureDefinition-mii-pr-biobank-observation-proliferation.md), [MII_PR_Biobank_Observation_Qualitaetspruefung](StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.md), [MII_PR_Biobank_Observation_Wachstumstyp](StructureDefinition-mii-pr-biobank-observation-wachstumstyp.md), [MII_PR_Biobank_Organization_Sammlung_Biobank](StructureDefinition-mii-pr-biobank-organization.md), [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md), [MII_PR_Biobank_Specimen_Bioprobe_Core](StructureDefinition-mii-pr-biobank-specimen-core.md), [MII_PR_Biobank_Specimen_Zellinie_Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md), [MII_PR_Biobank_Substance_Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md), [MII_SP_Biobank_Infektiositaetsstatus](SearchParameter-mii-sp-biobank-infektiositaetsstatus.md), [MII_SP_Biobank_Specimen_Feature](SearchParameter-mii-sp-biobank-specimen-feature.md), [MII_SP_Biobank_Specimen_Focus](SearchParameter-mii-sp-biobank-specimen-focus.md), [MII_VS_Biobank_Biosafety_Level_SNOMEDCT](ValueSet-mii-vs-biobank-biosafety-level-snomedct.md), [MII_VS_Biobank_BodyStructures_SCT](ValueSet-mii-vs-biobank-body-structures-sct.md), [MII_VS_Biobank_CellLine_Proliferation](ValueSet-mii-vs-biobank-cellline-proliferation.md), [MII_VS_Biobank_Cellline_Modification_CLO](ValueSet-mii-vs-biobank-cellline-modification-clo.md), [MII_VS_Biobank_Cellline_Morphology_SCT](ValueSet-mii-vs-biobank-cellline-morphology-sct.md), [MII_VS_Biobank_Containertyp_SCT](ValueSet-mii-vs-biobank-containertyp-sct.md), [MII_VS_Biobank_DNA_Concentration_Units_UCUM](ValueSet-mii-vs-biobank-dna-concentration-units-ucum.md), [MII_VS_Biobank_Karyotyp_SCT](ValueSet-mii-vs-biobank-karyotyp-sct.md), [MII_VS_Biobank_Laboratory_Procedure_SCT](ValueSet-mii-vs-biobank-laboratory-procedure-sct.md), [MII_VS_Biobank_Probenart_SCT](ValueSet-mii-vs-biobank-probenart-sct.md), [MII_VS_Biobank_Probenebene](ValueSet-mii-vs-biobank-probenebene.md), [MII_VS_Biobank_Substance_Additive_SCT](ValueSet-mii-vs-biobank-substance-additive-sct.md) and [MII_VS_Biobank_Wachstumpstyp_CLO](ValueSet-mii-vs-biobank-wachstumstyp-clo.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.3.0/CodeSystem-ISO3166Part1.html): [ConceptMap/mii-cm-biobank-fixation-type-sprec-sct](ConceptMap-mii-cm-biobank-fixation-type-sprec-sct.md), [ConceptMap/mii-cm-biobank-long-term-storage-sprec-sct](ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.md)... Show 31 more, [ConceptMap/mii-cm-biobank-primary-container-sprec-sct](ConceptMap-mii-cm-biobank-primary-container-sprec-sct.md), [ConceptMap/mii-cm-biobank-sample-type-sprec-sct](ConceptMap-mii-cm-biobank-sample-type-sprec-sct.md), [MII_CPS_Biobank_CapabilityStatement](CapabilityStatement-mii-cps-biobank-capabilitystatement.md), [MII_CS_Biobank_Contact_Type](CodeSystem-mii-cs-biobank-contact-type.md), [MII_EX_Biobank_Anzahl_Aliquots](StructureDefinition-mii-ex-biobank-anzahl-aliquots.md), [MII_EX_Biobank_Anzahl_Passagen](StructureDefinition-mii-ex-biobank-anzahl-passagen.md), [MII_EX_Biobank_Diagnose](StructureDefinition-mii-ex-biobank-diagnose.md), [MII_EX_Biobank_KontaktRolle](StructureDefinition-mii-ex-biobank-kontaktrolle.md), [MII_EX_Biobank_Kulturprotokoll](StructureDefinition-mii-ex-biobank-kulturprotokoll.md), [MII_EX_Biobank_Modifikationen](StructureDefinition-mii-ex-biobank-modifikationen.md), [MII_EX_Biobank_Verwaltende_Organisation](StructureDefinition-mii-ex-biobank-verwaltende-organisation.md), [MII_IG_Biobank_DE](index.md), [MII_LM_Biobank](StructureDefinition-Biobank.md), [MII_PR_Biobank_Observation_DNA_Konzentration](StructureDefinition-mii-pr-biobank-observation-dna-konzentration.md), [MII_PR_Biobank_Observation_Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md), [MII_PR_Biobank_Observation_Morphologie](StructureDefinition-mii-pr-biobank-observation-morphologie.md), [MII_PR_Biobank_Observation_Proliferation](StructureDefinition-mii-pr-biobank-observation-proliferation.md), [MII_PR_Biobank_Observation_Qualitaetspruefung](StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.md), [MII_PR_Biobank_Observation_Wachstumstyp](StructureDefinition-mii-pr-biobank-observation-wachstumstyp.md), [MII_PR_Biobank_Organization_Sammlung_Biobank](StructureDefinition-mii-pr-biobank-organization.md), [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md), [MII_PR_Biobank_Specimen_Zellinie_Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md), [MII_SP_Biobank_Infektiositaetsstatus](SearchParameter-mii-sp-biobank-infektiositaetsstatus.md), [MII_SP_Biobank_Specimen_Feature](SearchParameter-mii-sp-biobank-specimen-feature.md), [MII_SP_Biobank_Specimen_Focus](SearchParameter-mii-sp-biobank-specimen-focus.md), [MII_VS_Biobank_CellLine_Proliferation](ValueSet-mii-vs-biobank-cellline-proliferation.md), [MII_VS_Biobank_Cellline_Modification_CLO](ValueSet-mii-vs-biobank-cellline-modification-clo.md), [MII_VS_Biobank_Cellline_Morphology_SCT](ValueSet-mii-vs-biobank-cellline-morphology-sct.md), [MII_VS_Biobank_DNA_Concentration_Units_UCUM](ValueSet-mii-vs-biobank-dna-concentration-units-ucum.md), [MII_VS_Biobank_Karyotyp_SCT](ValueSet-mii-vs-biobank-karyotyp-sct.md) and [MII_VS_Biobank_Wachstumpstyp_CLO](ValueSet-mii-vs-biobank-wachstumstyp-clo.md)
 
 
 * It is a condition of HGNC funding from NIH and the Welcome Trust that the nomenclature and information provided is freely available to all. Anyone may use the HGNC data, but we request that they reference the **"HUGO Gene Nomenclature Committee at the European Bioinformatics Institute"** and the website where possible.
@@ -54,7 +58,7 @@ This publication includes IP covered under the following statements.
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [MII_EX_Biobank_Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md), [MII_PR_Biobank_Observation_DNA_Konzentration](StructureDefinition-mii-pr-biobank-observation-dna-konzentration.md)... Show 11 more, [MII_VS_Biobank_DNA_Concentration_Units_UCUM](ValueSet-mii-vs-biobank-dna-concentration-units-ucum.md), [Observation/DNAConcentrationObs1](Observation-DNAConcentrationObs1.md), [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md), [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md), [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md), [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md) and [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [MII_PR_Biobank_Observation_DNA_Konzentration](StructureDefinition-mii-pr-biobank-observation-dna-konzentration.md), [MII_VS_Biobank_DNA_Concentration_Units_UCUM](ValueSet-mii-vs-biobank-dna-concentration-units-ucum.md)... Show 10 more, [Observation/DNAConcentrationObs1](Observation-DNAConcentrationObs1.md), [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md), [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md), [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md), [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md) and [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md)
 
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
@@ -64,12 +68,12 @@ This publication includes IP covered under the following statements.
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Biobank_Feature_R5](StructureDefinition-mii-ex-biobank-feature-r5.md), [MII_EX_Biobank_Infektiositaetsstatus](StructureDefinition-mii-ex-biobank-infektiositaetsstatus.md)... Show 31 more, [MII_PR_Biobank_Observation_Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md), [MII_PR_Biobank_Observation_Morphologie](StructureDefinition-mii-pr-biobank-observation-morphologie.md), [MII_PR_Biobank_Observation_Proliferation](StructureDefinition-mii-pr-biobank-observation-proliferation.md), [MII_PR_Biobank_Observation_Qualitaetspruefung](StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.md), [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md), [MII_PR_Biobank_Specimen_Bioprobe_Core](StructureDefinition-mii-pr-biobank-specimen-core.md), [MII_PR_Biobank_Specimen_Zellinie_Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md), [MII_PR_Biobank_Substance_Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md), [MII_VS_Biobank_Biosafety_Level_SNOMEDCT](ValueSet-mii-vs-biobank-biosafety-level-snomedct.md), [MII_VS_Biobank_BodyStructures_SCT](ValueSet-mii-vs-biobank-body-structures-sct.md), [MII_VS_Biobank_CellLine_Proliferation](ValueSet-mii-vs-biobank-cellline-proliferation.md), [MII_VS_Biobank_Cellline_Morphology_SCT](ValueSet-mii-vs-biobank-cellline-morphology-sct.md), [MII_VS_Biobank_Containertyp_SCT](ValueSet-mii-vs-biobank-containertyp-sct.md), [MII_VS_Biobank_Karyotyp_SCT](ValueSet-mii-vs-biobank-karyotyp-sct.md), [MII_VS_Biobank_Laboratory_Procedure_SCT](ValueSet-mii-vs-biobank-laboratory-procedure-sct.md), [MII_VS_Biobank_Probenart_SCT](ValueSet-mii-vs-biobank-probenart-sct.md), [MII_VS_Biobank_Substance_Additive_SCT](ValueSet-mii-vs-biobank-substance-additive-sct.md), [Observation/KaryotypOrganoidLunge](Observation-KaryotypOrganoidLunge.md), [Observation/MorphologieOrganoidLunge](Observation-MorphologieOrganoidLunge.md), [Observation/QualitaetspruefungBuffyCoat](Observation-QualitaetspruefungBuffyCoat.md), [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md), [ServiceRequest/GewebeBiopsie](ServiceRequest-GewebeBiopsie.md), [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md), [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md), [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md), [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md) and [Substance/Heparin](Substance-Heparin.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_PR_Biobank_Observation_Karyotyp](StructureDefinition-mii-pr-biobank-observation-karyotyp.md), [MII_PR_Biobank_Observation_Morphologie](StructureDefinition-mii-pr-biobank-observation-morphologie.md)... Show 21 more, [MII_PR_Biobank_Observation_Proliferation](StructureDefinition-mii-pr-biobank-observation-proliferation.md), [MII_PR_Biobank_Observation_Qualitaetspruefung](StructureDefinition-mii-pr-biobank-observation-qualitaetspruefung.md), [MII_PR_Biobank_Specimen_Bioprobe](StructureDefinition-mii-pr-biobank-specimen.md), [MII_PR_Biobank_Specimen_Zellinie_Organoid](StructureDefinition-mii-pr-biobank-zellinie-organoid.md), [MII_VS_Biobank_CellLine_Proliferation](ValueSet-mii-vs-biobank-cellline-proliferation.md), [MII_VS_Biobank_Cellline_Morphology_SCT](ValueSet-mii-vs-biobank-cellline-morphology-sct.md), [MII_VS_Biobank_Karyotyp_SCT](ValueSet-mii-vs-biobank-karyotyp-sct.md), [Observation/KaryotypOrganoidLunge](Observation-KaryotypOrganoidLunge.md), [Observation/MorphologieOrganoidLunge](Observation-MorphologieOrganoidLunge.md), [Observation/QualitaetspruefungBuffyCoat](Observation-QualitaetspruefungBuffyCoat.md), [Observation/QualitaetspruefungPlasma](Observation-QualitaetspruefungPlasma.md), [ServiceRequest/GewebeBiopsie](ServiceRequest-GewebeBiopsie.md), [Specimen/AliquotBuffyCoat1](Specimen-AliquotBuffyCoat1.md), [Specimen/AliquotBuffyCoat2](Specimen-AliquotBuffyCoat2.md), [Specimen/AliquotgruppeBuffyCoat](Specimen-AliquotgruppeBuffyCoat.md), [Specimen/AliquotgruppeDNA](Specimen-AliquotgruppeDNA.md), [Specimen/AliquotgruppePlasma](Specimen-AliquotgruppePlasma.md), [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md), [Specimen/MusterprobeGewebe](Specimen-MusterprobeGewebe.md), [Specimen/OrganoidLunge](Specimen-OrganoidLunge.md) and [Substance/Heparin](Substance-Heparin.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [relevantClincialInformation](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0916.html): [MII_PR_Biobank_Specimen_Bioprobe_Core](StructureDefinition-mii-pr-biobank-specimen-core.md) and [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md)
+* [relevantClincialInformation](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0916.html): [Specimen/MusterprobeFluessig](Specimen-MusterprobeFluessig.md)
 
 
 ### IG-Parametereinstellungen und Expansionsparameter
@@ -119,7 +123,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot"
+      "valueString" : "2027.0.0-rc"
     },
     {
       "url" : "uri",
@@ -219,7 +223,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_IG_Biobank_DE",
   "title" : "MII IG Kerndatensatz-Modul Biobank",
   "status" : "active",
@@ -257,16 +261,16 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "version" : "2027.0.0"
   },
   {
+    "id" : "de_medizininformatikinitiative_kerndatensatz_base",
+    "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
+    "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
+    "version" : "2027.0.0"
+  },
+  {
     "id" : "eu_miabis_r4",
     "uri" : "https://fhir.miabis.bbmri-eric.eu",
     "packageId" : "eu.miabis.r4",
     "version" : "1.3.0"
-  },
-  {
-    "id" : "hl7_fhir_eu_laboratory",
-    "uri" : "http://hl7.eu/fhir/laboratory/ImplementationGuide/hl7.fhir.eu.laboratory",
-    "packageId" : "hl7.fhir.eu.laboratory",
-    "version" : "2.0.0"
   },
   {
     "id" : "hl7_fhir_uv_crmi",
@@ -315,7 +319,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "value",
-        "valueString" : "ballot"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -933,7 +937,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Substance/Heparin"
       },
       "name" : "Heparin",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1065,22 +1069,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-mii-cs-biobank-probenebene.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/mii-cs-biobank-probenebene"
-      },
-      "name" : "MII CS Biobank Probenebene",
-      "description" : "Codes um die Probenebene anzugeben",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:extension"
       },
       {
@@ -1133,70 +1121,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-biobank-ebene.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-biobank-ebene"
-      },
-      "name" : "MII EX Biobank Ebene",
-      "description" : "Mittels dieser Extension kann ausgedrückt werden, welcher Probenebene dieses Specimen zuzuordnen ist.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-biobank-einstellung-blutversorgung"
-      },
-      "name" : "MII EX Biobank Einstellung Blutversorgung",
-      "description" : "Zeitpunkt der Einstellung der Bluversorgung während der Entnahme. Wird z.B. für die Berechnung der kalten bzw. warem Ischämiezeiten benötigt.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-biobank-feature-r5.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-biobank-feature-r5"
-      },
-      "name" : "MII EX Biobank Feature R5",
-      "description" : "Die Extension ermöglicht es im Specimen das feature aus R5 zu nutzen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-biobank-infektiositaetsstatus.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-biobank-infektiositaetsstatus"
-      },
-      "name" : "MII EX Biobank Infektiositätsstatus",
-      "description" : "Extension zur Angabe des Infektiositätsstatus einer Probe anhand der Biosafety-Level-Einstufung (BSL-1 bis BSL-4, SNOMED CT) bzw. der Angabe, dass keine Infektionsgefahr bekannt ist.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-mii-ex-biobank-kulturprotokoll.html"
       }],
       "reference" : {
@@ -1220,22 +1144,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII EX Biobank Rolle des Kontaktes",
       "description" : "Mittels dieser Extension soll die Rolle der Kontaktperson in der probenverwaltenden Organisation angegeben werden, z.B. Principal Investigator, Direktor usw.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-biobank-temperaturbedingungen.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-biobank-temperaturbedingungen"
-      },
-      "name" : "MII EX Biobank Temperaturbedingungen",
-      "description" : "Um zu einer Verabeitung oder Lagerung die jeweils herrschenden Temperaturbedingungen (in °C) anzugeben soll diese Extension verwendet werden. Dabei soll nach Möglichkeit immer ein Wertebereich inkl. oberer und unterer Grenze angegeben werden.",
       "exampleBoolean" : false
     },
     {
@@ -1405,22 +1313,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-biobank-specimen-core.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-biobank-specimen-core"
-      },
-      "name" : "MII PR Biobank Specimen Bioprobe Core",
-      "description" : "Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem Profil ab.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-mii-pr-biobank-zellinie-organoid.html"
       }],
       "reference" : {
@@ -1428,54 +1320,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII PR Biobank Specimen Zellinie Organoid",
       "description" : "Abbildung einer MII Zellinie oder Organiods",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-biobank-substance-additiv.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-biobank-substance-additiv"
-      },
-      "name" : "MII PR Biobank Substance Additiv",
-      "description" : "Abbildung eines Additives, das zu einer Probe hinzugefügt werden kann",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-biosafety-level-snomedct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-biosafety-level-snomedct"
-      },
-      "name" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
-      "description" : "ValueSet zur Auswahl der Biosafety-Level-Einstufung einer Probe (SNOMED CT), inklusive eines Codes für 'keine Infektionsgefahr bekannt'.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-body-structures-sct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-body-structures-sct"
-      },
-      "name" : "MII VS Biobank BodyStructures SCT",
-      "description" : "Value Set for Specimen Collection Body Structures (SNOMED CT)",
       "exampleBoolean" : false
     },
     {
@@ -1517,22 +1361,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-containertyp-sct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-containertyp-sct"
-      },
-      "name" : "MII VS Biobank Containertyp SCT",
-      "description" : "Value Set for Container Types (SNOMED CT)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-biobank-dna-concentration-units-ucum.html"
       }],
       "reference" : {
@@ -1565,54 +1393,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-laboratory-procedure-sct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-laboratory-procedure-sct"
-      },
-      "name" : "MII VS Biobank Laboratory Procedure SCT",
-      "description" : "Value Set for Specimen Processing Laboratory Procedures (SNOMED CT)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-probenart-sct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-probenart-sct"
-      },
-      "name" : "MII VS Biobank Probenart SCT",
-      "description" : "Value Set for Sample Types (SNOMED CT)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-probenebene.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-probenebene"
-      },
-      "name" : "MII VS Biobank Probenebene",
-      "description" : "Value Set for specimen hierarchy levels in Biobanking",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-biobank-cellline-proliferation.html"
       }],
       "reference" : {
@@ -1620,22 +1400,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII VS Biobank Proliferation Zellinie",
       "description" : "Value Set for Proliferation Status of Cell Lines/Organoids",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-biobank-substance-additive-sct.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-biobank-substance-additive-sct"
-      },
-      "name" : "MII VS Biobank Substance Additive",
-      "description" : "Value Set for Substance Additives (SNOMED CT)",
       "exampleBoolean" : false
     },
     {

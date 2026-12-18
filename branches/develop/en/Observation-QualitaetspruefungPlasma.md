@@ -1,4 +1,4 @@
-# Qualitätsprüfung Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Qualitätsprüfung Plasma Aliquotgruppe - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Example Observation: Qualitätsprüfung Plasma Aliquotgruppe
 
@@ -37,6 +37,7 @@ Profile: [MII PR Biobank Observation Qualitätsprüfung](StructureDefinition-mii
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "386404008",
       "display" : "Quality monitoring (procedure)"
     }]

@@ -1,4 +1,4 @@
-# Änderungshistorie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Änderungshistorie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Änderungshistorie
 

@@ -1,4 +1,4 @@
-# Morphologie Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Morphologie Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel Observation: Morphologie Organoid Lungenbiopsie
 

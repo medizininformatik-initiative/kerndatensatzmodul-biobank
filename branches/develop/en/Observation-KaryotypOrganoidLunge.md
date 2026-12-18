@@ -1,4 +1,4 @@
-# Karyotyp Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Karyotyp Organoid Lungenbiopsie - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Example Observation: Karyotyp Organoid Lungenbiopsie
 

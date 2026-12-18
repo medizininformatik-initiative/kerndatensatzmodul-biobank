@@ -1,4 +1,4 @@
-# MII VS Biobank Wachstumpstyp CLO - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII VS Biobank Wachstumpstyp CLO - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## ValueSet: MII VS Biobank Wachstumpstyp CLO 
 
@@ -11,6 +11,8 @@
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -46,7 +48,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-wachstumstyp-clo",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_VS_Biobank_Wachstumpstyp_CLO",
   "title" : "MII VS Biobank Wachstumpstyp CLO",
   "status" : "active",
@@ -68,7 +70,6 @@
       "display" : "Germany"
     }]
   }],
-  "copyright" : "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement",
   "compose" : {
     "include" : [{
       "system" : "http://purl.obolibrary.org/obo/clo.owl",

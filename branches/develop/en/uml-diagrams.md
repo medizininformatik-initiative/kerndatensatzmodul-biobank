@@ -1,4 +1,4 @@
-# UML Diagrams - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# UML Diagrams - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## UML Diagrams
 

@@ -22,48 +22,21 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-specimen-collection-method.html" : "FHIR Specimen Collection Method",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-biobank-laboratory-procedure-sct.html" : "MII VS Biobank Laboratory Procedure SCT",
     "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "http://hl7.org/fhir/R4/valueset-substance-code.html" : "Substance Code",
-    "ValueSet-mii-vs-biobank-cellline-morphology-sct.html" : "MII VS Biobank Cellinie Morphology SCT",
-    "ValueSet-mii-vs-biobank-probenart-sct.html" : "MII VS Biobank Probenart SCT",
-    "ValueSet-mii-vs-biobank-containertyp-sct.html" : "MII VS Biobank Containertyp SCT",
-    "ConceptMap-mii-cm-biobank-sample-type-sprec-sct.html" : "SPREC 4.0 Sample Type Mapping",
-    "ValueSet-mii-vs-biobank-laboratory-procedure-sct.html" : "MII VS Biobank Laboratory Procedure SCT",
-    "ValueSet-mii-vs-biobank-substance-additive-sct.html" : "MII VS Biobank Substance Additive",
+    "https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-biobank-containertyp-sct.html" : "MII VS Biobank Containertyp SCT",
     "ConceptMap-mii-cm-biobank-fixation-type-sprec-sct.html" : "MII CM Biobank Fixation Type SPREC 4.0 SCT",
-    "ValueSet-mii-vs-biobank-biosafety-level-snomedct.html" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
+    "https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-biobank-body-structures-sct.html" : "MII VS Biobank BodyStructures SCT",
     "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.html" : "SPREC 4.0 Long-Term Storage Mapping",
+    "ValueSet-mii-vs-biobank-cellline-morphology-sct.html" : "MII VS Biobank Cellinie Morphology SCT",
+    "ConceptMap-mii-cm-biobank-sample-type-sprec-sct.html" : "SPREC 4.0 Sample Type Mapping",
     "ValueSet-mii-vs-biobank-karyotyp-sct.html" : "MII VS Biobank Karyotyp SCT",
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-biobank-probenart-sct.html" : "MII VS Biobank Probenart SCT",
+    "http://hl7.org/fhir/R4/valueset-specimen-collection-method.html" : "FHIR Specimen Collection Method",
+    "ConceptMap-mii-cm-biobank-long-term-storage-sprec-sct.html" : "SPREC 4.0 Long-Term Storage Mapping",
     "ValueSet-mii-vs-biobank-cellline-proliferation.html" : "MII VS Biobank Proliferation Zellinie",
-    "ValueSet-mii-vs-biobank-body-structures-sct.html" : "MII VS Biobank BodyStructures SCT",
     "ConceptMap-mii-cm-biobank-primary-container-sprec-sct.html" : "SPREC 4.0 Primary Container Mapping"
-  },
-  {
-    "url" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
-    "version" : "2.0.1",
-    "status" : "active",
-    "name" : "IcdO3",
-    "title" : "International Classification of Diseases for Oncology, version 3.",
-    "description" : "International Classification of Diseases for Oncology, version 3. For more information see http://www.who.int/classifications/icd/adaptations/oncology/en/.",
-    "oids" : ["2.16.840.1.113883.6.43.1"],
-    "uses" : {
-    },
-    "http://127.0.0.1:8090/fhir/ValueSet/mii-vs-onko-icdo3-topographie-v2025.0.x" : "MII VS Onkologie ICD-O-3 Topographie"
-  },
-  {
-    "url" : "http://terminology.hl7.org/CodeSystem/v2-0916",
-    "version" : "3.0.0",
-    "status" : "active",
-    "name" : "RelevantClincialInformation",
-    "title" : "relevantClincialInformation",
-    "description" : "Code system of concepts specifying additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies. Used in HL7 Version 2.x messaging in the OBR segment.",
-    "oids" : ["2.16.840.1.113883.18.422"],
-    "uses" : {
-    },
-    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0916.html" : "hl7VS-relevantClincialInformation"
   },
   {
     "url" : "http://unitsofmeasure.org",
@@ -86,16 +59,5 @@
     "uses" : {
     },
     "https://simplifier.net/resolve?scope=eu.miabis.r4@1.3.0&canonical=https://fhir.bbmri-eric.eu/ValueSet/miabis-detailed-sample-type-vs" : "DetailedSampleTypeVS"
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene",
-    "version" : "2027.0.0-ballot",
-    "status" : "active",
-    "name" : "MII_CS_Biobank_Probenebene",
-    "title" : "MII CS Biobank Probenebene",
-    "description" : "Codes um die Probenebene anzugeben",
-    "uses" : {
-    },
-    "ValueSet-mii-vs-biobank-probenebene.html" : "MII VS Biobank Probenebene"
   }]
 }

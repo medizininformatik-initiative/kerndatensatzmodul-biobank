@@ -1,4 +1,4 @@
-# Lungen-Organoid Kulturprotokoll - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Lungen-Organoid Kulturprotokoll - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Beispiel DocumentReference: Lungen-Organoid Kulturprotokoll
 

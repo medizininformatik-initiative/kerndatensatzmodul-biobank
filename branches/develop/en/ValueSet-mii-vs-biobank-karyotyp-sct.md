@@ -1,4 +1,4 @@
-# MII VS Biobank Karyotyp SCT - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII VS Biobank Karyotyp SCT - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## ValueSet: MII VS Biobank Karyotyp SCT 
 
@@ -11,6 +11,8 @@
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -46,7 +48,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-karyotyp-sct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_VS_Biobank_Karyotyp_SCT",
   "title" : "MII VS Biobank Karyotyp SCT",
   "status" : "active",
@@ -68,11 +70,11 @@
       "display" : "Germany"
     }]
   }],
-  "copyright" : "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement",
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "27159004",
         "display" : "Haploidy (cell structure)"

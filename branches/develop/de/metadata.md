@@ -1,4 +1,4 @@
-# Metadaten-Übersicht - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Metadaten-Übersicht - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Metadaten-Übersicht
 

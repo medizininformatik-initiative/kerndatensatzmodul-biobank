@@ -1,4 +1,4 @@
-# MII EX Biobank Anzahl Aliquots - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII EX Biobank Anzahl Aliquots - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Extension: MII EX Biobank Anzahl Aliquots 
 
@@ -69,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-anzahl-aliquots",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_EX_Biobank_Anzahl_Aliquots",
   "_name" : {
     "extension" : [{
@@ -99,7 +99,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
     }]
   },
   "status" : "active",
-  "date" : "2026-12-17T13:51:28+00:00",
+  "date" : "2026-12-18T13:51:35+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

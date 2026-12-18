@@ -1,4 +1,4 @@
-# Versionierung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# Versionierung - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Versionierung
 

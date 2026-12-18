@@ -1,4 +1,4 @@
-# MII PR Biobank Observation Proliferation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-ballot
+# MII PR Biobank Observation Proliferation - MII IG Kerndatensatz-Modul Biobank v2027.0.0-rc
 
 ## Ressourcenprofil: MII PR Biobank Observation Proliferation 
 
@@ -92,7 +92,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bioba
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-pr-biobank-observation-proliferation",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc",
   "name" : "MII_PR_Biobank_Observation_Proliferation",
   "_name" : {
     "extension" : [{
