@@ -7,9 +7,8 @@ break?" is answerable without reading Git history.
 Nothing on this list was withdrawn. Each entry was **moved to the organization's skill catalog**,
 [`forschungsgruppe-digital-health/agent-skills`](https://github.com/forschungsgruppe-digital-health/agent-skills),
 where it has since been developed further. The catalog is the single source of truth for those
-skills. They are still invocable here, under their catalog names, as **pinned vendored copies** kept
-in step by `scripts/sync-skills.sh` and verified by CI ([`README.md`](README.md)) — so this
-repository consumes them instead of maintaining a second version that drifts.
+skills. They are still invocable here, under their catalog names, as **vendored copies** of a
+catalog release ([`README.md`](README.md)). Nothing keeps these copies in step automatically.
 
 ## Tombstones
 
@@ -33,8 +32,7 @@ Both are **vendored back into this repository under their catalog names** —
 [`fhir-ig-translation/`](fhir-ig-translation/SKILL.md) — at the ref pinned in
 [`../skills-lock.json`](../skills-lock.json). Nothing needs installing to use them here, in this
 repository or in a module created from it; that is the whole point of vendoring them (see
-[`README.md`](README.md)). Refresh or verify with `scripts/sync-skills.sh [--check]`; bump the pin
-with `scripts/sync-skills.sh --ref vX.Y.Z`.
+[`README.md`](README.md)).
 
 To install them **elsewhere** — globally, or into an unrelated checkout — use the catalog's own
 installer:
@@ -54,8 +52,6 @@ which also covers the pinned-sync-workflow and submodule paths.
 
 Do not run a bare `npx skills add` **inside this checkout**: `.claude/skills` and `.agents/skills`
 are symlinks to `skills/`, so it writes into the vendored tree at whatever ref you typed.
-`scripts/sync-skills.sh` runs the same installer at the pinned ref, with `--copy`, which is what the
-drift check compares against.
 
 ## What stays here
 

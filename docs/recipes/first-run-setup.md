@@ -202,10 +202,8 @@ that belong to the org catalog `agent-skills` (`fhir-ig-analysis`, `fhir-ig-tran
 **vendored** — copied into the repository at a pinned ref — so "Use this template" brought them with
 it and an agent can invoke them immediately. Nothing to install, no variable to set.
 
-They also stay honest on their own: `sync-skills.yml` verifies them against the pin in
-`skills-lock.json` on every pull request and opens a repair PR if a copy ever drifts. Moving to a
-newer catalog release is a deliberate step — `scripts/sync-skills.sh --ref vX.Y.Z` — proposed by the
-weekly dependency check, never automatic.
+No workflow checks or updates these copies any more. `skills-lock.json` records the catalog release
+they came from; see [`skills/README.md`](../../skills/README.md).
 
 ---
 
